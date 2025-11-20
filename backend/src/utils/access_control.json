@@ -1,0 +1,47 @@
+{
+  "access_role_name": "Client Admin",
+  "role": {
+    "role_name": "Client Admin",
+    "role_description": "This is a Access Control",
+    "user_group": []
+  },
+  "entity_mapping": [],
+  "permissions": [
+    {
+      "module_name": "KPI Dashboard",
+      "view_permission": true,
+      "edit_permission": false,
+      "configure_permission": false,
+      "admin_permission": false
+    },
+    {
+      "module_name": "KPI Wizard",
+      "view_permission": true,
+      "edit_permission": true,
+      "configure_permission": false,
+      "admin_permission": false
+    },
+    {
+      "module_name": "Agent Console",
+      "view_permission": true,
+      "edit_permission": false,
+      "configure_permission": false,
+      "admin_permission": false
+    },
+    {
+      "module_name": "Alerts & Notifications",
+      "view_permission": true,
+      "edit_permission": true,
+      "configure_permission": false,
+      "admin_permission": true
+    }
+  ],
+  "time_restrictions": {
+    "start_datetime": null,
+    "end_datetime": null,
+    "display_string": "AnyTime"
+  },
+  "audit_trail_logging": true,
+  "override_rules": [],
+  "is_enabled_status": true
+}

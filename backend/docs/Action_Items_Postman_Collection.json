@@ -1,0 +1,1097 @@
+{
+    "info": {
+        "_postman_id": "action-items-api-collection",
+        "name": "Action Items API - Complete Test Suite",
+        "description": "Comprehensive Postman collection for testing all Action Items API endpoints including the new filters (due_date_filter and source_filter)",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+        "_exporter_id": "action-items-api"
+    },
+    "item": [
+        {
+            "name": "1. Create Action Item",
+            "item": [
+                {
+                    "name": "Create Basic Action Item",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"tenant_id\": 789,\n  \"created_by\": 123,\n  \"created_by_name\": \"John Doe\",\n  \"title\": \"Fix Revenue KPI Alert\",\n  \"description\": \"Revenue has dropped by 15% this month. Need to investigate and implement corrective measures.\",\n  \"priority\": \"High\",\n  \"due_date\": \"2024-02-15T10:00:00Z\",\n  \"trigger_source\": \"KPI\",\n  \"trigger_source_id\": \"507f1f77bcf86cd799439011\",\n  \"assigned_to\": {\n    \"type\": \"User\",\n    \"id\": 124,\n    \"name\": \"Jane Smith\"\n  },\n  \"tags\": [\"revenue\", \"urgent\", \"kpi-alert\"]\n}"
+                        },
+                        "url": {
+                            "raw": "{{base_url}}/action_items/create",
+                            "host": [
+                                "{{base_url}}"
+                            ],
+                            "path": [
+                                "action_items",
+                                "create"
+                            ]
+                        },
+                        "description": "Create a basic action item with all required fields"
+                    },
+                    "response": []
+                },
+                {
+                    "name": "Create Agent-Triggered Action Item",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"tenant_id\": 789,\n  \"created_by\": 456,\n  \"created_by_name\": \"Jane Doe\",\n  \"title\": \"Marketing Optimization Required\",\n  \"description\": \"AI agent detected inefficient marketing spend patterns. Optimization needed.\",\n  \"priority\": \"Medium\",\n  \"due_date\": \"2024-02-20T17:00:00Z\",\n  \"trigger_source\": \"Agent\",\n  \"trigger_source_id\": \"507f1f77bcf86cd799439022\",\n  \"assigned_to\": {\n    \"type\": \"Role\",\n    \"id\": \"marketing_manager\",\n    \"name\": \"Marketing Manager\"\n  },\n  \"tags\": [\"marketing\", \"optimization\", \"ai-agent\"]\n}"
+                        },
+                        "url": {
+                            "raw": "{{base_url}}/action_items/create",
+                            "host": [
+                                "{{base_url}}"
+                            ],
+                            "path": [
+                                "action_items",
+                                "create"
+                            ]
+                        },
+                        "description": "Create an action item triggered by an AI agent"
+                    },
+                    "response": []
+                },
+                {
+                    "name": "Create Manual Action Item",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"tenant_id\": 789,\n  \"created_by\": 789,\n  \"created_by_name\": \"Mike Johnson\",\n  \"title\": \"Team Training Session\",\n  \"description\": \"Schedule team training session for new software tools\",\n  \"priority\": \"Low\",\n  \"due_date\": \"2024-03-01T14:00:00Z\",\n  \"trigger_source\": \"Manual\",\n  \"assigned_to\": {\n    \"type\": \"Department\",\n    \"id\": \"hr\",\n    \"name\": \"Human Resources\"\n  },\n  \"tags\": [\"training\", \"team\", \"manual\"]\n}"
+                        },
+                        "url": {
+                            "raw": "{{base_url}}/action_items/create",
+                            "host": [
+                                "{{base_url}}"
+                            ],
+                            "path": [
+                                "action_items",
+                                "create"
+                            ]
+                        },
+                        "description": "Create a manually created action item"
+                    },
+                    "response": []
+                }
+            ],
+            "description": "Test cases for creating action items with different trigger sources"
+        },
+        {
+            "name": "2. Get Action Items (List with Filters)",
+            "item": [
+                {
+                    "name": "Get All Action Items (Basic)",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"tenant_id\": 789,\n  \"page\": 1,\n  \"page_size\": 10\n}"
+                        },
+                        "url": {
+                            "raw": "{{base_url}}/action_items/list",
+                            "host": [
+                                "{{base_url}}"
+                            ],
+                            "path": [
+                                "action_items",
+                                "list"
+                            ]
+                        },
+                        "description": "Get all action items with basic pagination"
+                    },
+                    "response": []
+                },
+                {
+                    "name": "Filter by Status",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"tenant_id\": 789,\n  \"page\": 1,\n  \"page_size\": 10,\n  \"status_filter\": [\"Open\", \"In Progress\"]\n}"
+                        },
+                        "url": {
+                            "raw": "{{base_url}}/action_items/list",
+                            "host": [
+                                "{{base_url}}"
+                            ],
+                            "path": [
+                                "action_items",
+                                "list"
+                            ]
+                        },
+                        "description": "Filter action items by status"
+                    },
+                    "response": []
+                },
+                {
+                    "name": "Filter by Priority",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"tenant_id\": 789,\n  \"page\": 1,\n  \"page_size\": 10,\n  \"priority_filter\": [\"High\", \"Medium\"]\n}"
+                        },
+                        "url": {
+                            "raw": "{{base_url}}/action_items/list",
+                            "host": [
+                                "{{base_url}}"
+                            ],
+                            "path": [
+                                "action_items",
+                                "list"
+                            ]
+                        },
+                        "description": "Filter action items by priority"
+                    },
+                    "response": []
+                },
+                {
+                    "name": "Filter by Assignment Type",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"tenant_id\": 789,\n  \"page\": 1,\n  \"page_size\": 10,\n  \"assigned_to_type\": \"User\",\n  \"assigned_to_id\": 124\n}"
+                        },
+                        "url": {
+                            "raw": "{{base_url}}/action_items/list",
+                            "host": [
+                                "{{base_url}}"
+                            ],
+                            "path": [
+                                "action_items",
+                                "list"
+                            ]
+                        },
+                        "description": "Filter action items by assignment type and specific assignee"
+                    },
+                    "response": []
+                },
+                {
+                    "name": "Filter by Trigger Source",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"tenant_id\": 789,\n  \"page\": 1,\n  \"page_size\": 10,\n  \"trigger_source_filter\": [\"KPI\", \"Agent\"]\n}"
+                        },
+                        "url": {
+                            "raw": "{{base_url}}/action_items/list",
+                            "host": [
+                                "{{base_url}}"
+                            ],
+                            "path": [
+                                "action_items",
+                                "list"
+                            ]
+                        },
+                        "description": "Filter action items by trigger source"
+                    },
+                    "response": []
+                },
+                {
+                    "name": "NEW: Filter by Due Date",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"tenant_id\": 789,\n  \"page\": 1,\n  \"page_size\": 10,\n  \"due_date_filter\": \"2024-02-15T10:00:00Z\"\n}"
+                        },
+                        "url": {
+                            "raw": "{{base_url}}/action_items/list",
+                            "host": [
+                                "{{base_url}}"
+                            ],
+                            "path": [
+                                "action_items",
+                                "list"
+                            ]
+                        },
+                        "description": "Filter action items by specific due date (NEW FILTER)"
+                    },
+                    "response": []
+                },
+                {
+                    "name": "NEW: Filter by Source (Agents)",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"tenant_id\": 789,\n  \"page\": 1,\n  \"page_size\": 10,\n  \"source_filter\": [\n    {\n      \"agent_id\": \"507f1f77bcf86cd799439011\",\n      \"agent_name\": \"Marketing Optimization Agent\"\n    },\n    {\n      \"agent_id\": \"507f1f77bcf86cd799439012\",\n      \"agent_name\": \"Revenue Analysis Agent\"\n    }\n  ]\n}"
+                        },
+                        "url": {
+                            "raw": "{{base_url}}/action_items/list",
+                            "host": [
+                                "{{base_url}}"
+                            ],
+                            "path": [
+                                "action_items",
+                                "list"
+                            ]
+                        },
+                        "description": "Filter action items by specific agents (NEW FILTER)"
+                    },
+                    "response": []
+                },
+                {
+                    "name": "Combined Filters (All Filters)",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"tenant_id\": 789,\n  \"page\": 1,\n  \"page_size\": 20,\n  \"status_filter\": [\"Open\", \"In Progress\"],\n  \"priority_filter\": [\"High\", \"Medium\"],\n  \"assigned_to_type\": \"User\",\n  \"trigger_source_filter\": [\"Agent\"],\n  \"due_date_filter\": \"2024-02-15T10:00:00Z\",\n  \"source_filter\": [\n    {\n      \"agent_id\": \"507f1f77bcf86cd799439011\",\n      \"agent_name\": \"Marketing Optimization Agent\"\n    }\n  ]\n}"
+                        },
+                        "url": {
+                            "raw": "{{base_url}}/action_items/list",
+                            "host": [
+                                "{{base_url}}"
+                            ],
+                            "path": [
+                                "action_items",
+                                "list"
+                            ]
+                        },
+                        "description": "Test all filters combined for complex querying"
+                    },
+                    "response": []
+                }
+            ],
+            "description": "Test cases for the /list endpoint with all available filters including the new ones"
+        },
+        {
+            "name": "3. Get Single Action Item",
+            "item": [
+                {
+                    "name": "Get Action Item by ID",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"tenant_id\": 789,\n  \"action_item_id\": \"507f1f77bcf86cd799439012\"\n}"
+                        },
+                        "url": {
+                            "raw": "{{base_url}}/action_items/get-item",
+                            "host": [
+                                "{{base_url}}"
+                            ],
+                            "path": [
+                                "action_items",
+                                "get-item"
+                            ]
+                        },
+                        "description": "Get a single action item with its complete history"
+                    },
+                    "response": []
+                }
+            ],
+            "description": "Test cases for retrieving individual action items"
+        },
+        {
+            "name": "4. Get My Action Items",
+            "item": [
+                {
+                    "name": "Get My Action Items (Basic)",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"tenant_id\": 789,\n  \"user_id\": 123,\n  \"page\": 1,\n  \"page_size\": 10\n}"
+                        },
+                        "url": {
+                            "raw": "{{base_url}}/action_items/my-actions",
+                            "host": [
+                                "{{base_url}}"
+                            ],
+                            "path": [
+                                "action_items",
+                                "my-actions"
+                            ]
+                        },
+                        "description": "Get action items assigned to a specific user"
+                    },
+                    "response": []
+                },
+                {
+                    "name": "Get My Action Items with Status Filter",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"tenant_id\": 789,\n  \"user_id\": 123,\n  \"page\": 1,\n  \"page_size\": 10,\n  \"status_filter\": [\"Open\", \"In Progress\"]\n}"
+                        },
+                        "url": {
+                            "raw": "{{base_url}}/action_items/my-actions",
+                            "host": [
+                                "{{base_url}}"
+                            ],
+                            "path": [
+                                "action_items",
+                                "my-actions"
+                            ]
+                        },
+                        "description": "Get user's action items filtered by status"
+                    },
+                    "response": []
+                }
+            ],
+            "description": "Test cases for getting user-specific action items"
+        },
+        {
+            "name": "5. Get Action Items Summary",
+            "item": [
+                {
+                    "name": "Get Summary Dashboard",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"tenant_id\": 789\n}"
+                        },
+                        "url": {
+                            "raw": "{{base_url}}/action_items/summary",
+                            "host": [
+                                "{{base_url}}"
+                            ],
+                            "path": [
+                                "action_items",
+                                "summary"
+                            ]
+                        },
+                        "description": "Get action items summary for dashboard"
+                    },
+                    "response": []
+                }
+            ],
+            "description": "Test cases for dashboard summary endpoint"
+        },
+        {
+            "name": "6. Update Action Item",
+            "item": [
+                {
+                    "name": "Update Action Item (Full Update)",
+                    "request": {
+                        "method": "PUT",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"tenant_id\": 789,\n  \"updated_by\": 123,\n  \"updated_by_name\": \"John Doe\",\n  \"title\": \"Fix Revenue KPI Alert - Updated\",\n  \"description\": \"Updated description with more details and context\",\n  \"priority\": \"Medium\",\n  \"due_date\": \"2024-02-20T10:00:00Z\",\n  \"assigned_to\": {\n    \"type\": \"User\",\n    \"id\": 125,\n    \"name\": \"Mike Johnson\"\n  },\n  \"tags\": [\"revenue\", \"updated\", \"kpi-alert\"]\n}"
+                        },
+                        "url": {
+                            "raw": "{{base_url}}/action_items/update/{{action_item_id}}",
+                            "host": [
+                                "{{base_url}}"
+                            ],
+                            "path": [
+                                "action_items",
+                                "update",
+                                "{{action_item_id}}"
+                            ]
+                        },
+                        "description": "Update an action item with all fields"
+                    },
+                    "response": []
+                },
+                {
+                    "name": "Update Action Item (Partial Update)",
+                    "request": {
+                        "method": "PUT",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"tenant_id\": 789,\n  \"updated_by\": 123,\n  \"updated_by_name\": \"John Doe\",\n  \"priority\": \"High\",\n  \"due_date\": \"2024-02-18T15:00:00Z\"\n}"
+                        },
+                        "url": {
+                            "raw": "{{base_url}}/action_items/update/{{action_item_id}}",
+                            "host": [
+                                "{{base_url}}"
+                            ],
+                            "path": [
+                                "action_items",
+                                "update",
+                                "{{action_item_id}}"
+                            ]
+                        },
+                        "description": "Update only specific fields of an action item"
+                    },
+                    "response": []
+                }
+            ],
+            "description": "Test cases for updating action items"
+        },
+        {
+            "name": "7. Update Action Item Status",
+            "item": [
+                {
+                    "name": "Update Status to In Progress",
+                    "request": {
+                        "method": "PUT",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"tenant_id\": 789,\n  \"updated_by\": 124,\n  \"updated_by_name\": \"Jane Smith\",\n  \"status\": \"In Progress\",\n  \"comment\": \"Started working on the issue. Investigating root cause.\"\n}"
+                        },
+                        "url": {
+                            "raw": "{{base_url}}/action_items/update/{{action_item_id}}/status",
+                            "host": [
+                                "{{base_url}}"
+                            ],
+                            "path": [
+                                "action_items",
+                                "update",
+                                "{{action_item_id}}",
+                                "status"
+                            ]
+                        },
+                        "description": "Update action item status to In Progress"
+                    },
+                    "response": []
+                },
+                {
+                    "name": "Update Status to Completed",
+                    "request": {
+                        "method": "PUT",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"tenant_id\": 789,\n  \"updated_by\": 124,\n  \"updated_by_name\": \"Jane Smith\",\n  \"status\": \"Completed\",\n  \"comment\": \"Successfully implemented the corrective measures. Revenue is now back on track.\"\n}"
+                        },
+                        "url": {
+                            "raw": "{{base_url}}/action_items/update/{{action_item_id}}/status",
+                            "host": [
+                                "{{base_url}}"
+                            ],
+                            "path": [
+                                "action_items",
+                                "update",
+                                "{{action_item_id}}",
+                                "status"
+                            ]
+                        },
+                        "description": "Update action item status to Completed"
+                    },
+                    "response": []
+                },
+                {
+                    "name": "Update Status to Closed",
+                    "request": {
+                        "method": "PUT",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"tenant_id\": 789,\n  \"updated_by\": 123,\n  \"updated_by_name\": \"John Doe\",\n  \"status\": \"Closed\",\n  \"comment\": \"Action item has been fully resolved and verified.\"\n}"
+                        },
+                        "url": {
+                            "raw": "{{base_url}}/action_items/update/{{action_item_id}}/status",
+                            "host": [
+                                "{{base_url}}"
+                            ],
+                            "path": [
+                                "action_items",
+                                "update",
+                                "{{action_item_id}}",
+                                "status"
+                            ]
+                        },
+                        "description": "Update action item status to Closed"
+                    },
+                    "response": []
+                }
+            ],
+            "description": "Test cases for updating action item status"
+        },
+        {
+            "name": "8. Add Comments",
+            "item": [
+                {
+                    "name": "Add Comment to Action Item",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"tenant_id\": 789,\n  \"added_by\": 124,\n  \"added_by_name\": \"Jane Smith\",\n  \"comment\": \"Found the root cause. The issue was with the payment processing system. Working on a fix now.\"\n}"
+                        },
+                        "url": {
+                            "raw": "{{base_url}}/action_items/add-comment/{{action_item_id}}",
+                            "host": [
+                                "{{base_url}}"
+                            ],
+                            "path": [
+                                "action_items",
+                                "add-comment",
+                                "{{action_item_id}}"
+                            ]
+                        },
+                        "description": "Add a comment to an action item"
+                    },
+                    "response": []
+                },
+                {
+                    "name": "Add Multiple Comments",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"tenant_id\": 789,\n  \"added_by\": 125,\n  \"added_by_name\": \"Mike Johnson\",\n  \"comment\": \"Additional context: The issue affects multiple payment gateways. Need to coordinate with finance team.\"\n}"
+                        },
+                        "url": {
+                            "raw": "{{base_url}}/action_items/add-comment/{{action_item_id}}",
+                            "host": [
+                                "{{base_url}}"
+                            ],
+                            "path": [
+                                "action_items",
+                                "add-comment",
+                                "{{action_item_id}}"
+                            ]
+                        },
+                        "description": "Add another comment to the same action item"
+                    },
+                    "response": []
+                }
+            ],
+            "description": "Test cases for adding comments to action items"
+        },
+        {
+            "name": "9. Delete Action Item",
+            "item": [
+                {
+                    "name": "Delete Action Item",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"tenant_id\": 789,\n  \"action_item_id\": \"507f1f77bcf86cd799439012\",\n  \"deleted_by\": 123,\n  \"deleted_by_name\": \"John Doe\"\n}"
+                        },
+                        "url": {
+                            "raw": "{{base_url}}/action_items/delete",
+                            "host": [
+                                "{{base_url}}"
+                            ],
+                            "path": [
+                                "action_items",
+                                "delete"
+                            ]
+                        },
+                        "description": "Delete an action item and its history"
+                    },
+                    "response": []
+                }
+            ],
+            "description": "Test cases for deleting action items"
+        },
+        {
+            "name": "10. Activity Feed",
+            "item": [
+                {
+                    "name": "Get Activity Feed (All)",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"tenant_id\": 789,\n  \"page\": 1,\n  \"page_size\": 20\n}"
+                        },
+                        "url": {
+                            "raw": "{{base_url}}/action_items/activity-feed",
+                            "host": [
+                                "{{base_url}}"
+                            ],
+                            "path": [
+                                "action_items",
+                                "activity-feed"
+                            ]
+                        },
+                        "description": "Get activity feed for all action items"
+                    },
+                    "response": []
+                },
+                {
+                    "name": "Get Activity Feed for Specific Action Item",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"tenant_id\": 789,\n  \"action_item_id\": \"507f1f77bcf86cd799439012\",\n  \"page\": 1,\n  \"page_size\": 20\n}"
+                        },
+                        "url": {
+                            "raw": "{{base_url}}/action_items/activity-feed",
+                            "host": [
+                                "{{base_url}}"
+                            ],
+                            "path": [
+                                "action_items",
+                                "activity-feed"
+                            ]
+                        },
+                        "description": "Get activity feed for a specific action item"
+                    },
+                    "response": []
+                },
+                {
+                    "name": "Get Activity Feed Filtered by Action Types",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"tenant_id\": 789,\n  \"page\": 1,\n  \"page_size\": 20,\n  \"action_types\": [\"created\", \"updated\", \"status_changed\"]\n}"
+                        },
+                        "url": {
+                            "raw": "{{base_url}}/action_items/activity-feed",
+                            "host": [
+                                "{{base_url}}"
+                            ],
+                            "path": [
+                                "action_items",
+                                "activity-feed"
+                            ]
+                        },
+                        "description": "Get activity feed filtered by specific action types"
+                    },
+                    "response": []
+                }
+            ],
+            "description": "Test cases for activity feed endpoint"
+        },
+        {
+            "name": "11. File Upload Endpoints",
+            "item": [
+                {
+                    "name": "Create Action Item with Files",
+                    "request": {
+                        "method": "POST",
+                        "header": [],
+                        "body": {
+                            "mode": "formdata",
+                            "formdata": [
+                                {
+                                    "key": "tenant_id",
+                                    "value": "789",
+                                    "type": "text"
+                                },
+                                {
+                                    "key": "created_by",
+                                    "value": "123",
+                                    "type": "text"
+                                },
+                                {
+                                    "key": "created_by_name",
+                                    "value": "John Doe",
+                                    "type": "text"
+                                },
+                                {
+                                    "key": "title",
+                                    "value": "Review Documents",
+                                    "type": "text"
+                                },
+                                {
+                                    "key": "description",
+                                    "value": "Please review the attached documents",
+                                    "type": "text"
+                                },
+                                {
+                                    "key": "priority",
+                                    "value": "High",
+                                    "type": "text"
+                                },
+                                {
+                                    "key": "trigger_source",
+                                    "value": "Manual",
+                                    "type": "text"
+                                },
+                                {
+                                    "key": "assigned_to",
+                                    "value": "{\"type\":\"User\",\"id\":124,\"name\":\"Jane Smith\"}",
+                                    "type": "text"
+                                },
+                                {
+                                    "key": "due_date",
+                                    "value": "2024-02-25T10:00:00Z",
+                                    "type": "text"
+                                },
+                                {
+                                    "key": "tags",
+                                    "value": "[\"urgent\",\"finance\"]",
+                                    "type": "text"
+                                },
+                                {
+                                    "key": "files",
+                                    "type": "file",
+                                    "src": []
+                                }
+                            ]
+                        },
+                        "url": {
+                            "raw": "{{base_url}}/action_items/create-with-files",
+                            "host": [
+                                "{{base_url}}"
+                            ],
+                            "path": [
+                                "action_items",
+                                "create-with-files"
+                            ]
+                        },
+                        "description": "Create action item with file attachments"
+                    },
+                    "response": []
+                },
+                {
+                    "name": "Update Action Item with Files",
+                    "request": {
+                        "method": "PUT",
+                        "header": [],
+                        "body": {
+                            "mode": "formdata",
+                            "formdata": [
+                                {
+                                    "key": "tenant_id",
+                                    "value": "789",
+                                    "type": "text"
+                                },
+                                {
+                                    "key": "updated_by",
+                                    "value": "123",
+                                    "type": "text"
+                                },
+                                {
+                                    "key": "updated_by_name",
+                                    "value": "John Doe",
+                                    "type": "text"
+                                },
+                                {
+                                    "key": "priority",
+                                    "value": "Medium",
+                                    "type": "text"
+                                },
+                                {
+                                    "key": "files",
+                                    "type": "file",
+                                    "src": []
+                                }
+                            ]
+                        },
+                        "url": {
+                            "raw": "{{base_url}}/action_items/update-with-files/{{action_item_id}}",
+                            "host": [
+                                "{{base_url}}"
+                            ],
+                            "path": [
+                                "action_items",
+                                "update-with-files",
+                                "{{action_item_id}}"
+                            ]
+                        },
+                        "description": "Update action item with additional file attachments"
+                    },
+                    "response": []
+                }
+            ],
+            "description": "Test cases for file upload endpoints"
+        },
+        {
+            "name": "12. Error Handling Tests",
+            "item": [
+                {
+                    "name": "Invalid Request Data (400)",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"tenant_id\": 789,\n  \"title\": \"Missing required fields\"\n}"
+                        },
+                        "url": {
+                            "raw": "{{base_url}}/action_items/create",
+                            "host": [
+                                "{{base_url}}"
+                            ],
+                            "path": [
+                                "action_items",
+                                "create"
+                            ]
+                        },
+                        "description": "Test error handling for missing required fields"
+                    },
+                    "response": []
+                },
+                {
+                    "name": "Action Item Not Found (404)",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"tenant_id\": 789,\n  \"action_item_id\": \"507f1f77bcf86cd799439999\"\n}"
+                        },
+                        "url": {
+                            "raw": "{{base_url}}/action_items/get-item",
+                            "host": [
+                                "{{base_url}}"
+                            ],
+                            "path": [
+                                "action_items",
+                                "get-item"
+                            ]
+                        },
+                        "description": "Test error handling for non-existent action item"
+                    },
+                    "response": []
+                },
+                {
+                    "name": "Invalid Enum Value (400)",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"tenant_id\": 789,\n  \"created_by\": 123,\n  \"created_by_name\": \"John Doe\",\n  \"title\": \"Test\",\n  \"description\": \"Test description\",\n  \"priority\": \"InvalidPriority\",\n  \"trigger_source\": \"Manual\",\n  \"assigned_to\": {\n    \"type\": \"User\",\n    \"id\": 124,\n    \"name\": \"Jane Smith\"\n  }\n}"
+                        },
+                        "url": {
+                            "raw": "{{base_url}}/action_items/create",
+                            "host": [
+                                "{{base_url}}"
+                            ],
+                            "path": [
+                                "action_items",
+                                "create"
+                            ]
+                        },
+                        "description": "Test error handling for invalid enum values"
+                    },
+                    "response": []
+                }
+            ],
+            "description": "Test cases for error handling scenarios"
+        }
+    ],
+    "event": [
+        {
+            "listen": "prerequest",
+            "script": {
+                "type": "text/javascript",
+                "exec": [
+                    "// Set dynamic variables for testing",
+                    "if (!pm.environment.get('action_item_id')) {",
+                    "    pm.environment.set('action_item_id', '507f1f77bcf86cd799439012');",
+                    "}",
+                    "",
+                    "// Generate timestamp for unique requests",
+                    "pm.environment.set('timestamp', new Date().toISOString());"
+                ]
+            }
+        },
+        {
+            "listen": "test",
+            "script": {
+                "type": "text/javascript",
+                "exec": [
+                    "// Basic response validation",
+                    "pm.test('Status code is successful', function () {",
+                    "    pm.expect(pm.response.code).to.be.oneOf([200, 201]);",
+                    "});",
+                    "",
+                    "pm.test('Response has required structure', function () {",
+                    "    const jsonData = pm.response.json();",
+                    "    pm.expect(jsonData).to.have.property('status');",
+                    "    pm.expect(jsonData).to.have.property('message');",
+                    "    pm.expect(jsonData).to.have.property('data');",
+                    "});",
+                    "",
+                    "pm.test('Response status is true', function () {",
+                    "    const jsonData = pm.response.json();",
+                    "    pm.expect(jsonData.status).to.be.true;",
+                    "});",
+                    "",
+                    "// Extract action_item_id from create responses for use in other requests",
+                    "if (pm.response.code === 201 && pm.response.json().data && pm.response.json().data.id) {",
+                    "    pm.environment.set('action_item_id', pm.response.json().data.id);",
+                    "}"
+                ]
+            }
+        }
+    ],
+    "variable": [
+        {
+            "key": "base_url",
+            "value": "http://localhost:8000",
+            "type": "string"
+        },
+        {
+            "key": "action_item_id",
+            "value": "507f1f77bcf86cd799439012",
+            "type": "string"
+        },
+        {
+            "key": "tenant_id",
+            "value": "789",
+            "type": "string"
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+ [
+            {
+                "name": "monitoring_agent",
+                "display_name": "Monitoring Agent",
+                "description": "Processes KPI data and logs it.",
+                "status": "active"
+            },
+            {
+                "name": "anomaly_agent",
+                "display_name": "Anomaly Agent",
+                "description": "Detects anomalies in KPI monitoring data.",
+                "status": "active"
+            },
+            {
+                "name": "rca_agent",
+                "display_name": "RCA Agent",
+                "description": "Performs (RCA - Root cause analysis) on detected anomalies.",
+                "status": "active"
+            }
+ ]

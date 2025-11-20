@@ -1,0 +1,2913 @@
+[
+  {
+    "name": "Total Revenue",
+    "description": "Total hospital revenue from all sources",
+    "unit": "Currency",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Finance",
+    "tags": [
+      "revenue",
+      "finance",
+      "growth"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Sum(All Revenue Sources)",
+    "kpi_threshold_config": {
+      "target_value": 28,
+      "red_range": {
+        "min": 9,
+        "max": 25
+      },
+      "yellow_range": {
+        "min": 46,
+        "max": 48
+      },
+      "green_range": {
+        "min": 71,
+        "max": 100
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Private Revenue",
+    "description": "Revenue from private pay patients",
+    "unit": "Currency",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Finance",
+    "tags": [
+      "private",
+      "revenue",
+      "self-pay"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Sum(Private Patient Revenue)",
+    "kpi_threshold_config": {
+      "target_value": 6,
+      "red_range": {
+        "min": 20,
+        "max": 22
+      },
+      "yellow_range": {
+        "min": 45,
+        "max": 51
+      },
+      "green_range": {
+        "min": 79,
+        "max": 82
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Insurance Revenue by Company",
+    "description": "Revenue from different insurance providers",
+    "unit": "Currency",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Finance",
+    "tags": [
+      "insurance",
+      "payer",
+      "revenue"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "Sum(Revenue by Insurance Provider)",
+    "kpi_threshold_config": {
+      "target_value": 53,
+      "red_range": {
+        "min": 1,
+        "max": 26
+      },
+      "yellow_range": {
+        "min": 53,
+        "max": 59
+      },
+      "green_range": {
+        "min": 74,
+        "max": 89
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Corporate Revenue",
+    "description": "Revenue from corporate health packages",
+    "unit": "Currency",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Finance",
+    "tags": [
+      "corporate",
+      "B2B",
+      "revenue"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "Sum(Corporate Health Revenue)",
+    "kpi_threshold_config": {
+      "target_value": 42,
+      "red_range": {
+        "min": 16,
+        "max": 28
+      },
+      "yellow_range": {
+        "min": 42,
+        "max": 58
+      },
+      "green_range": {
+        "min": 86,
+        "max": 97
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Operating Costs",
+    "description": "Total operating expenses",
+    "unit": "Currency",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Finance",
+    "tags": [
+      "cost",
+      "expense",
+      "operations"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Sum(All Operating Expenses)",
+    "kpi_threshold_config": {
+      "target_value": 33,
+      "red_range": {
+        "min": 10,
+        "max": 30
+      },
+      "yellow_range": {
+        "min": 32,
+        "max": 39
+      },
+      "green_range": {
+        "min": 82,
+        "max": 99
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Net Profit Margin",
+    "description": "Net profit as % of total revenue",
+    "unit": "%",
+    "frequency": "Quarterly",
+    "sector": "healthcare",
+    "category": "Finance",
+    "tags": [
+      "margin",
+      "profit",
+      "finance"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "(Net Profit/Total Revenue)×100",
+    "kpi_threshold_config": {
+      "target_value": 85,
+      "red_range": {
+        "min": 4,
+        "max": 7
+      },
+      "yellow_range": {
+        "min": 49,
+        "max": 51
+      },
+      "green_range": {
+        "min": 61,
+        "max": 83
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Average Revenue Per Patient (ARPP)",
+    "description": "Average revenue generated per patient",
+    "unit": "Currency",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Finance",
+    "tags": [
+      "ARPP",
+      "revenue",
+      "patient"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Total Revenue/Number of Patients",
+    "kpi_threshold_config": {
+      "target_value": 14,
+      "red_range": {
+        "min": 23,
+        "max": 25
+      },
+      "yellow_range": {
+        "min": 52,
+        "max": 60
+      },
+      "green_range": {
+        "min": 65,
+        "max": 85
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Cost per Discharge",
+    "description": "Average cost per patient discharged",
+    "unit": "Currency",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Finance",
+    "tags": [
+      "cost",
+      "discharge",
+      "efficiency"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "Total Costs/Number of Discharges",
+    "kpi_threshold_config": {
+      "target_value": 92,
+      "red_range": {
+        "min": 24,
+        "max": 27
+      },
+      "yellow_range": {
+        "min": 36,
+        "max": 49
+      },
+      "green_range": {
+        "min": 60,
+        "max": 80
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Days Sales Outstanding (DSO)",
+    "description": "Average days to collect payments",
+    "unit": "Days",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Finance",
+    "tags": [
+      "DSO",
+      "collection",
+      "AR"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "(Accounts Receivable/Revenue)×Days",
+    "kpi_threshold_config": {
+      "target_value": 33,
+      "red_range": {
+        "min": 5,
+        "max": 11
+      },
+      "yellow_range": {
+        "min": 45,
+        "max": 60
+      },
+      "green_range": {
+        "min": 69,
+        "max": 72
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Operating Cash Flow",
+    "description": "Cash from operating activities",
+    "unit": "Currency",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Finance",
+    "tags": [
+      "cash flow",
+      "liquidity",
+      "finance"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "EBITDA - Working Capital Changes",
+    "kpi_threshold_config": {
+      "target_value": 95,
+      "red_range": {
+        "min": 8,
+        "max": 22
+      },
+      "yellow_range": {
+        "min": 50,
+        "max": 58
+      },
+      "green_range": {
+        "min": 91,
+        "max": 99
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Bad Debt Ratio",
+    "description": "Uncollectible accounts as % of revenue",
+    "unit": "%",
+    "frequency": "Quarterly",
+    "sector": "healthcare",
+    "category": "Finance",
+    "tags": [
+      "bad debt",
+      "collection",
+      "finance"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "(Bad Debt/Total Revenue)×100",
+    "kpi_threshold_config": {
+      "target_value": 56,
+      "red_range": {
+        "min": 23,
+        "max": 30
+      },
+      "yellow_range": {
+        "min": 45,
+        "max": 57
+      },
+      "green_range": {
+        "min": 71,
+        "max": 99
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Payor Mix Distribution",
+    "description": "Revenue distribution across payer types",
+    "unit": "%",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Finance",
+    "tags": [
+      "payor mix",
+      "insurance",
+      "revenue"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "(Payer Revenue/Total Revenue)×100",
+    "kpi_threshold_config": {
+      "target_value": 72,
+      "red_range": {
+        "min": 7,
+        "max": 25
+      },
+      "yellow_range": {
+        "min": 34,
+        "max": 48
+      },
+      "green_range": {
+        "min": 90,
+        "max": 98
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Inpatient Admissions",
+    "description": "Number of patients admitted >24 hours",
+    "unit": "Count",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "Operations",
+    "tags": [
+      "admissions",
+      "inpatient",
+      "volume"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Count(Inpatient Admissions)",
+    "kpi_threshold_config": {
+      "target_value": 92,
+      "red_range": {
+        "min": 7,
+        "max": 27
+      },
+      "yellow_range": {
+        "min": 50,
+        "max": 60
+      },
+      "green_range": {
+        "min": 90,
+        "max": 99
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Outpatient Visits",
+    "description": "Number of outpatient encounters",
+    "unit": "Count",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "Operations",
+    "tags": [
+      "outpatient",
+      "visits",
+      "volume"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Count(Outpatient Visits)",
+    "kpi_threshold_config": {
+      "target_value": 95,
+      "red_range": {
+        "min": 24,
+        "max": 27
+      },
+      "yellow_range": {
+        "min": 42,
+        "max": 51
+      },
+      "green_range": {
+        "min": 72,
+        "max": 95
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Bed Occupancy Rate",
+    "description": "% of beds occupied",
+    "unit": "%",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "Operations",
+    "tags": [
+      "occupancy",
+      "beds",
+      "capacity"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "(Occupied Beds/Total Beds)×100",
+    "kpi_threshold_config": {
+      "target_value": 50,
+      "red_range": {
+        "min": 4,
+        "max": 13
+      },
+      "yellow_range": {
+        "min": 33,
+        "max": 59
+      },
+      "green_range": {
+        "min": 93,
+        "max": 100
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Length of Stay (LOS) per Patient",
+    "description": "Average days patient stays",
+    "unit": "Days",
+    "frequency": "Weekly",
+    "sector": "healthcare",
+    "category": "Operations",
+    "tags": [
+      "LOS",
+      "efficiency",
+      "stay"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "Sum(LOS)/Patient Count",
+    "kpi_threshold_config": {
+      "target_value": 69,
+      "red_range": {
+        "min": 5,
+        "max": 21
+      },
+      "yellow_range": {
+        "min": 34,
+        "max": 36
+      },
+      "green_range": {
+        "min": 70,
+        "max": 94
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Average Consultation Time",
+    "description": "Average time per consultation",
+    "unit": "Minutes",
+    "frequency": "Weekly",
+    "sector": "healthcare",
+    "category": "Operations",
+    "tags": [
+      "consultation",
+      "time",
+      "efficiency"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Total Consultation Time/Consultations",
+    "kpi_threshold_config": {
+      "target_value": 100,
+      "red_range": {
+        "min": 13,
+        "max": 29
+      },
+      "yellow_range": {
+        "min": 53,
+        "max": 56
+      },
+      "green_range": {
+        "min": 71,
+        "max": 92
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Patient Wait Time",
+    "description": "Average time patients wait",
+    "unit": "Minutes",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "Operations",
+    "tags": [
+      "wait time",
+      "patient experience"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "Total Wait Time/Patient Count",
+    "kpi_threshold_config": {
+      "target_value": 76,
+      "red_range": {
+        "min": 9,
+        "max": 17
+      },
+      "yellow_range": {
+        "min": 45,
+        "max": 47
+      },
+      "green_range": {
+        "min": 75,
+        "max": 93
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Bed Turnover Rate",
+    "description": "Rate of bed utilization",
+    "unit": "Rate",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Operations",
+    "tags": [
+      "turnover",
+      "beds",
+      "utilization"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "Discharges/Average Beds",
+    "kpi_threshold_config": {
+      "target_value": 84,
+      "red_range": {
+        "min": 5,
+        "max": 6
+      },
+      "yellow_range": {
+        "min": 33,
+        "max": 38
+      },
+      "green_range": {
+        "min": 75,
+        "max": 82
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Emergency Response Time",
+    "description": "Time to respond to emergencies",
+    "unit": "Minutes",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "Operations",
+    "tags": [
+      "emergency",
+      "response",
+      "time"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "Average Response Time",
+    "kpi_threshold_config": {
+      "target_value": 7,
+      "red_range": {
+        "min": 17,
+        "max": 20
+      },
+      "yellow_range": {
+        "min": 37,
+        "max": 47
+      },
+      "green_range": {
+        "min": 64,
+        "max": 86
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Surgery Turnaround Time",
+    "description": "Time between surgeries in OR",
+    "unit": "Minutes",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "Operations",
+    "tags": [
+      "surgery",
+      "turnaround",
+      "OR"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "Time Between Cases",
+    "kpi_threshold_config": {
+      "target_value": 37,
+      "red_range": {
+        "min": 21,
+        "max": 27
+      },
+      "yellow_range": {
+        "min": 36,
+        "max": 39
+      },
+      "green_range": {
+        "min": 75,
+        "max": 86
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Discharge Process Time",
+    "description": "Time from discharge order to patient leaving",
+    "unit": "Hours",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "Operations",
+    "tags": [
+      "discharge",
+      "process",
+      "efficiency"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "Discharge Time - Order Time",
+    "kpi_threshold_config": {
+      "target_value": 29,
+      "red_range": {
+        "min": 10,
+        "max": 18
+      },
+      "yellow_range": {
+        "min": 39,
+        "max": 59
+      },
+      "green_range": {
+        "min": 94,
+        "max": 98
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Readmission Rate",
+    "description": "% patients readmitted within 30 days",
+    "unit": "%",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Quality",
+    "tags": [
+      "readmission",
+      "quality",
+      "outcome"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "(Readmissions/Discharges)×100",
+    "kpi_threshold_config": {
+      "target_value": 30,
+      "red_range": {
+        "min": 0,
+        "max": 14
+      },
+      "yellow_range": {
+        "min": 32,
+        "max": 42
+      },
+      "green_range": {
+        "min": 81,
+        "max": 93
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Patient Satisfaction Score",
+    "description": "Overall patient satisfaction rating",
+    "unit": "Score",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Quality",
+    "tags": [
+      "satisfaction",
+      "quality",
+      "HCAHPS"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "Average(Patient Survey Scores)",
+    "kpi_threshold_config": {
+      "target_value": 98,
+      "red_range": {
+        "min": 6,
+        "max": 19
+      },
+      "yellow_range": {
+        "min": 53,
+        "max": 58
+      },
+      "green_range": {
+        "min": 74,
+        "max": 90
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Infection Control Rate",
+    "description": "Hospital-acquired infection rate",
+    "unit": "%",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Quality",
+    "tags": [
+      "infection",
+      "safety",
+      "quality"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "(HAIs/Patient Days)×1000",
+    "kpi_threshold_config": {
+      "target_value": 63,
+      "red_range": {
+        "min": 14,
+        "max": 23
+      },
+      "yellow_range": {
+        "min": 55,
+        "max": 56
+      },
+      "green_range": {
+        "min": 70,
+        "max": 87
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Mortality Rate",
+    "description": "Death rate during hospital stay",
+    "unit": "%",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Quality",
+    "tags": [
+      "mortality",
+      "outcome",
+      "quality"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "(Deaths/Total Patients)×100",
+    "kpi_threshold_config": {
+      "target_value": 20,
+      "red_range": {
+        "min": 10,
+        "max": 24
+      },
+      "yellow_range": {
+        "min": 34,
+        "max": 59
+      },
+      "green_range": {
+        "min": 91,
+        "max": 95
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Medication Error Rate",
+    "description": "Rate of medication errors",
+    "unit": "%",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Quality",
+    "tags": [
+      "medication",
+      "error",
+      "safety"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "(Medication Errors/Total Doses)×100",
+    "kpi_threshold_config": {
+      "target_value": 90,
+      "red_range": {
+        "min": 19,
+        "max": 28
+      },
+      "yellow_range": {
+        "min": 53,
+        "max": 55
+      },
+      "green_range": {
+        "min": 88,
+        "max": 95
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Total Immunizations Given",
+    "description": "Number of vaccines administered",
+    "unit": "Count",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Clinical",
+    "tags": [
+      "immunization",
+      "vaccination",
+      "prevention"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Count(Immunizations)",
+    "kpi_threshold_config": {
+      "target_value": 35,
+      "red_range": {
+        "min": 20,
+        "max": 24
+      },
+      "yellow_range": {
+        "min": 31,
+        "max": 42
+      },
+      "green_range": {
+        "min": 89,
+        "max": 96
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Total Diagnoses Treated by Type",
+    "description": "Number of diagnoses by category",
+    "unit": "Count",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Clinical",
+    "tags": [
+      "diagnosis",
+      "clinical",
+      "volume"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Count(Diagnoses by Type)",
+    "kpi_threshold_config": {
+      "target_value": 13,
+      "red_range": {
+        "min": 22,
+        "max": 23
+      },
+      "yellow_range": {
+        "min": 32,
+        "max": 36
+      },
+      "green_range": {
+        "min": 68,
+        "max": 91
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Surgical Complication Rate",
+    "description": "Rate of post-surgical complications",
+    "unit": "%",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Clinical",
+    "tags": [
+      "surgery",
+      "complications",
+      "quality"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "(Complications/Total Surgeries)×100",
+    "kpi_threshold_config": {
+      "target_value": 22,
+      "red_range": {
+        "min": 1,
+        "max": 8
+      },
+      "yellow_range": {
+        "min": 47,
+        "max": 54
+      },
+      "green_range": {
+        "min": 93,
+        "max": 95
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Critical Care Utilization",
+    "description": "ICU/CCU bed utilization",
+    "unit": "%",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "Clinical",
+    "tags": [
+      "critical care",
+      "ICU",
+      "utilization"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "(ICU Days/ICU Capacity)×100",
+    "kpi_threshold_config": {
+      "target_value": 42,
+      "red_range": {
+        "min": 1,
+        "max": 17
+      },
+      "yellow_range": {
+        "min": 53,
+        "max": 58
+      },
+      "green_range": {
+        "min": 78,
+        "max": 90
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Procedure Success Rate",
+    "description": "Success rate of medical procedures",
+    "unit": "%",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Clinical",
+    "tags": [
+      "procedure",
+      "success",
+      "outcome"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "(Successful Procedures/Total)×100",
+    "kpi_threshold_config": {
+      "target_value": 91,
+      "red_range": {
+        "min": 3,
+        "max": 22
+      },
+      "yellow_range": {
+        "min": 35,
+        "max": 41
+      },
+      "green_range": {
+        "min": 95,
+        "max": 98
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Total Tests Conducted",
+    "description": "Total number of lab tests",
+    "unit": "Count",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "Lab",
+    "tags": [
+      "lab",
+      "tests",
+      "volume"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Count(Lab Tests)",
+    "kpi_threshold_config": {
+      "target_value": 7,
+      "red_range": {
+        "min": 20,
+        "max": 29
+      },
+      "yellow_range": {
+        "min": 53,
+        "max": 59
+      },
+      "green_range": {
+        "min": 89,
+        "max": 90
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Tests Conducted per Department",
+    "description": "Lab tests by requesting department",
+    "unit": "Count",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "Lab",
+    "tags": [
+      "lab",
+      "department",
+      "utilization"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "Count(Tests by Department)",
+    "kpi_threshold_config": {
+      "target_value": 16,
+      "red_range": {
+        "min": 7,
+        "max": 8
+      },
+      "yellow_range": {
+        "min": 54,
+        "max": 58
+      },
+      "green_range": {
+        "min": 66,
+        "max": 91
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Lab Technician Productivity",
+    "description": "Tests processed per technician",
+    "unit": "Count",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "Lab",
+    "tags": [
+      "lab",
+      "productivity",
+      "efficiency"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "Tests/Technician/Day",
+    "kpi_threshold_config": {
+      "target_value": 81,
+      "red_range": {
+        "min": 24,
+        "max": 25
+      },
+      "yellow_range": {
+        "min": 36,
+        "max": 50
+      },
+      "green_range": {
+        "min": 85,
+        "max": 86
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Sample Rejection Rate",
+    "description": "% of samples rejected",
+    "unit": "%",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "Lab",
+    "tags": [
+      "lab",
+      "rejection",
+      "quality"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "(Rejected Samples/Total)×100",
+    "kpi_threshold_config": {
+      "target_value": 46,
+      "red_range": {
+        "min": 11,
+        "max": 13
+      },
+      "yellow_range": {
+        "min": 34,
+        "max": 39
+      },
+      "green_range": {
+        "min": 90,
+        "max": 93
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Revenue from Laboratory Tests",
+    "description": "Revenue generated from lab services",
+    "unit": "Currency",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Lab",
+    "tags": [
+      "lab",
+      "revenue",
+      "finance"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Sum(Lab Test Revenue)",
+    "kpi_threshold_config": {
+      "target_value": 91,
+      "red_range": {
+        "min": 11,
+        "max": 29
+      },
+      "yellow_range": {
+        "min": 43,
+        "max": 50
+      },
+      "green_range": {
+        "min": 95,
+        "max": 100
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Equipment Utilization Rate",
+    "description": "% time equipment is in use",
+    "unit": "%",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "Lab",
+    "tags": [
+      "lab",
+      "equipment",
+      "utilization"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "(Usage Time/Available Time)×100",
+    "kpi_threshold_config": {
+      "target_value": 44,
+      "red_range": {
+        "min": 12,
+        "max": 19
+      },
+      "yellow_range": {
+        "min": 30,
+        "max": 45
+      },
+      "green_range": {
+        "min": 86,
+        "max": 97
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Error Rate in Test Results",
+    "description": "% of erroneous test results",
+    "unit": "%",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "Lab",
+    "tags": [
+      "lab",
+      "error",
+      "quality"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "(Erroneous Results/Total Tests)×100",
+    "kpi_threshold_config": {
+      "target_value": 49,
+      "red_range": {
+        "min": 0,
+        "max": 30
+      },
+      "yellow_range": {
+        "min": 51,
+        "max": 52
+      },
+      "green_range": {
+        "min": 64,
+        "max": 72
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Average Test Turnaround Time",
+    "description": "Average time to complete tests",
+    "unit": "Minutes",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "Lab",
+    "tags": [
+      "lab",
+      "turnaround",
+      "efficiency"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "Average(Completion Time - Order Time)",
+    "kpi_threshold_config": {
+      "target_value": 7,
+      "red_range": {
+        "min": 0,
+        "max": 14
+      },
+      "yellow_range": {
+        "min": 30,
+        "max": 42
+      },
+      "green_range": {
+        "min": 85,
+        "max": 87
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Insurance vs Private Test Revenue",
+    "description": "Revenue mix by payer type",
+    "unit": "%",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Lab",
+    "tags": [
+      "lab",
+      "payer mix",
+      "revenue"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "(Private Revenue/Total Lab Revenue)×100",
+    "kpi_threshold_config": {
+      "target_value": 82,
+      "red_range": {
+        "min": 5,
+        "max": 16
+      },
+      "yellow_range": {
+        "min": 53,
+        "max": 58
+      },
+      "green_range": {
+        "min": 84,
+        "max": 93
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Patient Satisfaction with Lab Services",
+    "description": "Lab service satisfaction score",
+    "unit": "Score",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Lab",
+    "tags": [
+      "lab",
+      "satisfaction",
+      "patient"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "Average(Lab Satisfaction Scores)",
+    "kpi_threshold_config": {
+      "target_value": 88,
+      "red_range": {
+        "min": 6,
+        "max": 20
+      },
+      "yellow_range": {
+        "min": 41,
+        "max": 46
+      },
+      "green_range": {
+        "min": 85,
+        "max": 97
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Total Pharmacy Revenue",
+    "description": "Total revenue from pharmacy services",
+    "unit": "Currency",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Pharmacy",
+    "tags": [
+      "pharmacy",
+      "revenue",
+      "finance"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Sum(Pharmacy Revenue)",
+    "kpi_threshold_config": {
+      "target_value": 76,
+      "red_range": {
+        "min": 11,
+        "max": 22
+      },
+      "yellow_range": {
+        "min": 53,
+        "max": 59
+      },
+      "green_range": {
+        "min": 87,
+        "max": 90
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Revenue by Drug Category",
+    "description": "Revenue breakdown by drug type",
+    "unit": "Currency",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Pharmacy",
+    "tags": [
+      "pharmacy",
+      "drugs",
+      "revenue"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "Sum(Revenue by Category)",
+    "kpi_threshold_config": {
+      "target_value": 38,
+      "red_range": {
+        "min": 10,
+        "max": 12
+      },
+      "yellow_range": {
+        "min": 36,
+        "max": 50
+      },
+      "green_range": {
+        "min": 74,
+        "max": 82
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Daily & Monthly Sales Volume",
+    "description": "Volume of pharmacy sales",
+    "unit": "Count",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "Pharmacy",
+    "tags": [
+      "pharmacy",
+      "sales",
+      "volume"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Count(Items Sold)",
+    "kpi_threshold_config": {
+      "target_value": 5,
+      "red_range": {
+        "min": 22,
+        "max": 29
+      },
+      "yellow_range": {
+        "min": 33,
+        "max": 47
+      },
+      "green_range": {
+        "min": 72,
+        "max": 97
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Stock Turnover Rate",
+    "description": "How quickly inventory moves",
+    "unit": "Times/Year",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Pharmacy",
+    "tags": [
+      "pharmacy",
+      "inventory",
+      "turnover"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "Cost of Goods Sold/Average Inventory",
+    "kpi_threshold_config": {
+      "target_value": 65,
+      "red_range": {
+        "min": 11,
+        "max": 23
+      },
+      "yellow_range": {
+        "min": 37,
+        "max": 60
+      },
+      "green_range": {
+        "min": 65,
+        "max": 87
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Out-of-Stock Rate",
+    "description": "% time items are out of stock",
+    "unit": "%",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "Pharmacy",
+    "tags": [
+      "pharmacy",
+      "stock",
+      "availability"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "(Out-of-Stock Items/Total Items)×100",
+    "kpi_threshold_config": {
+      "target_value": 6,
+      "red_range": {
+        "min": 0,
+        "max": 26
+      },
+      "yellow_range": {
+        "min": 50,
+        "max": 60
+      },
+      "green_range": {
+        "min": 64,
+        "max": 67
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Expired Drugs Percentage",
+    "description": "% of drugs that expire unused",
+    "unit": "%",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Pharmacy",
+    "tags": [
+      "pharmacy",
+      "expiry",
+      "waste"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "(Expired Drugs Value/Total Stock)×100",
+    "kpi_threshold_config": {
+      "target_value": 16,
+      "red_range": {
+        "min": 3,
+        "max": 13
+      },
+      "yellow_range": {
+        "min": 36,
+        "max": 51
+      },
+      "green_range": {
+        "min": 64,
+        "max": 99
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Average Prescription Fulfillment Time",
+    "description": "Time to fill prescriptions",
+    "unit": "Minutes",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "Pharmacy",
+    "tags": [
+      "pharmacy",
+      "fulfillment",
+      "time"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "Average(Fulfillment Time)",
+    "kpi_threshold_config": {
+      "target_value": 40,
+      "red_range": {
+        "min": 0,
+        "max": 14
+      },
+      "yellow_range": {
+        "min": 35,
+        "max": 57
+      },
+      "green_range": {
+        "min": 71,
+        "max": 96
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Pharmacy Order Accuracy Rate",
+    "description": "% of orders filled correctly",
+    "unit": "%",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "Pharmacy",
+    "tags": [
+      "pharmacy",
+      "accuracy",
+      "quality"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "(Accurate Orders/Total Orders)×100",
+    "kpi_threshold_config": {
+      "target_value": 9,
+      "red_range": {
+        "min": 0,
+        "max": 14
+      },
+      "yellow_range": {
+        "min": 45,
+        "max": 60
+      },
+      "green_range": {
+        "min": 68,
+        "max": 96
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Patient Satisfaction Score",
+    "description": "Patient satisfaction with pharmacy",
+    "unit": "Score",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Pharmacy",
+    "tags": [
+      "pharmacy",
+      "satisfaction",
+      "patient"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "Average(Pharmacy Satisfaction)",
+    "kpi_threshold_config": {
+      "target_value": 37,
+      "red_range": {
+        "min": 16,
+        "max": 18
+      },
+      "yellow_range": {
+        "min": 39,
+        "max": 49
+      },
+      "green_range": {
+        "min": 66,
+        "max": 76
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Medication Error Rate",
+    "description": "Rate of dispensing errors",
+    "unit": "%",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "Pharmacy",
+    "tags": [
+      "pharmacy",
+      "error",
+      "safety"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "(Dispensing Errors/Total Orders)×100",
+    "kpi_threshold_config": {
+      "target_value": 55,
+      "red_range": {
+        "min": 8,
+        "max": 28
+      },
+      "yellow_range": {
+        "min": 31,
+        "max": 40
+      },
+      "green_range": {
+        "min": 61,
+        "max": 80
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Total Radiology Investigations",
+    "description": "Number of radiology procedures",
+    "unit": "Count",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "Radiology",
+    "tags": [
+      "radiology",
+      "imaging",
+      "volume"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Count(Radiology Procedures)",
+    "kpi_threshold_config": {
+      "target_value": 43,
+      "red_range": {
+        "min": 15,
+        "max": 16
+      },
+      "yellow_range": {
+        "min": 43,
+        "max": 54
+      },
+      "green_range": {
+        "min": 64,
+        "max": 73
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Radiology Investigations by Type",
+    "description": "Breakdown by imaging modality",
+    "unit": "Count",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "Radiology",
+    "tags": [
+      "radiology",
+      "modality",
+      "distribution"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "Count by Modality Type",
+    "kpi_threshold_config": {
+      "target_value": 70,
+      "red_range": {
+        "min": 21,
+        "max": 23
+      },
+      "yellow_range": {
+        "min": 46,
+        "max": 56
+      },
+      "green_range": {
+        "min": 72,
+        "max": 95
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Coverage Type Distribution",
+    "description": "Insurance vs private radiology",
+    "unit": "%",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Radiology",
+    "tags": [
+      "radiology",
+      "payer",
+      "distribution"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "(Coverage Type/Total)×100",
+    "kpi_threshold_config": {
+      "target_value": 40,
+      "red_range": {
+        "min": 7,
+        "max": 17
+      },
+      "yellow_range": {
+        "min": 32,
+        "max": 55
+      },
+      "green_range": {
+        "min": 80,
+        "max": 84
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Average Turnaround Time",
+    "description": "Time from order to report",
+    "unit": "Hours",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "Radiology",
+    "tags": [
+      "radiology",
+      "turnaround",
+      "efficiency"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "Average(Report Time - Order Time)",
+    "kpi_threshold_config": {
+      "target_value": 76,
+      "red_range": {
+        "min": 0,
+        "max": 8
+      },
+      "yellow_range": {
+        "min": 47,
+        "max": 56
+      },
+      "green_range": {
+        "min": 75,
+        "max": 92
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Revenue from Radiology Services",
+    "description": "Revenue from imaging services",
+    "unit": "Currency",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Radiology",
+    "tags": [
+      "radiology",
+      "revenue",
+      "finance"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Sum(Radiology Revenue)",
+    "kpi_threshold_config": {
+      "target_value": 74,
+      "red_range": {
+        "min": 21,
+        "max": 26
+      },
+      "yellow_range": {
+        "min": 42,
+        "max": 58
+      },
+      "green_range": {
+        "min": 67,
+        "max": 81
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Total Immunizations Given",
+    "description": "Vaccines administered by nurses",
+    "unit": "Count",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Clinical Nursing",
+    "tags": [
+      "nursing",
+      "immunization",
+      "prevention"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Count(Nursing-Administered Vaccines)",
+    "kpi_threshold_config": {
+      "target_value": 2,
+      "red_range": {
+        "min": 21,
+        "max": 28
+      },
+      "yellow_range": {
+        "min": 31,
+        "max": 34
+      },
+      "green_range": {
+        "min": 85,
+        "max": 89
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Total Diagnoses Treated",
+    "description": "Nursing care for different diagnoses",
+    "unit": "Count",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Clinical Nursing",
+    "tags": [
+      "nursing",
+      "diagnosis",
+      "care"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Count(Nursing Care Episodes)",
+    "kpi_threshold_config": {
+      "target_value": 39,
+      "red_range": {
+        "min": 9,
+        "max": 14
+      },
+      "yellow_range": {
+        "min": 49,
+        "max": 60
+      },
+      "green_range": {
+        "min": 78,
+        "max": 85
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Total Re-Admissions",
+    "description": "Readmissions under nursing care",
+    "unit": "Count",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Clinical Nursing",
+    "tags": [
+      "nursing",
+      "readmission",
+      "quality"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "Count(Readmissions)",
+    "kpi_threshold_config": {
+      "target_value": 88,
+      "red_range": {
+        "min": 8,
+        "max": 24
+      },
+      "yellow_range": {
+        "min": 55,
+        "max": 60
+      },
+      "green_range": {
+        "min": 73,
+        "max": 83
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Total In-Patients (Monthly)",
+    "description": "Monthly inpatient census",
+    "unit": "Count",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Clinical Nursing",
+    "tags": [
+      "nursing",
+      "inpatient",
+      "census"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Count(Monthly Inpatients)",
+    "kpi_threshold_config": {
+      "target_value": 42,
+      "red_range": {
+        "min": 4,
+        "max": 12
+      },
+      "yellow_range": {
+        "min": 46,
+        "max": 59
+      },
+      "green_range": {
+        "min": 85,
+        "max": 100
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Total Out-Patients (Monthly)",
+    "description": "Monthly outpatient encounters",
+    "unit": "Count",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Clinical Nursing",
+    "tags": [
+      "nursing",
+      "outpatient",
+      "volume"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Count(Monthly Outpatients)",
+    "kpi_threshold_config": {
+      "target_value": 67,
+      "red_range": {
+        "min": 25,
+        "max": 26
+      },
+      "yellow_range": {
+        "min": 50,
+        "max": 54
+      },
+      "green_range": {
+        "min": 86,
+        "max": 91
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Number of Consultations",
+    "description": "Total doctor consultations",
+    "unit": "Count",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "Clinical Doctors",
+    "tags": [
+      "doctor",
+      "consultation",
+      "volume"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Count(Consultations)",
+    "kpi_threshold_config": {
+      "target_value": 24,
+      "red_range": {
+        "min": 14,
+        "max": 29
+      },
+      "yellow_range": {
+        "min": 41,
+        "max": 51
+      },
+      "green_range": {
+        "min": 69,
+        "max": 91
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Average Consultation Time",
+    "description": "Time spent per consultation",
+    "unit": "Minutes",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "Clinical Doctors",
+    "tags": [
+      "doctor",
+      "consultation",
+      "time"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Total Time/Consultations",
+    "kpi_threshold_config": {
+      "target_value": 21,
+      "red_range": {
+        "min": 24,
+        "max": 27
+      },
+      "yellow_range": {
+        "min": 42,
+        "max": 51
+      },
+      "green_range": {
+        "min": 64,
+        "max": 87
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Patient Satisfaction Score",
+    "description": "Satisfaction with doctor care",
+    "unit": "Score",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Clinical Doctors",
+    "tags": [
+      "doctor",
+      "satisfaction",
+      "patient"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "Average(Doctor Satisfaction)",
+    "kpi_threshold_config": {
+      "target_value": 96,
+      "red_range": {
+        "min": 9,
+        "max": 28
+      },
+      "yellow_range": {
+        "min": 45,
+        "max": 47
+      },
+      "green_range": {
+        "min": 94,
+        "max": 96
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Readmission Rate",
+    "description": "Readmissions by doctor",
+    "unit": "%",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Clinical Doctors",
+    "tags": [
+      "doctor",
+      "readmission",
+      "quality"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "(Doctor Readmissions/Discharges)×100",
+    "kpi_threshold_config": {
+      "target_value": 95,
+      "red_range": {
+        "min": 14,
+        "max": 17
+      },
+      "yellow_range": {
+        "min": 44,
+        "max": 47
+      },
+      "green_range": {
+        "min": 92,
+        "max": 95
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Diagnosis Accuracy Rate",
+    "description": "Accuracy of initial diagnosis",
+    "unit": "%",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Clinical Doctors",
+    "tags": [
+      "doctor",
+      "diagnosis",
+      "accuracy"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "(Accurate Diagnoses/Total)×100",
+    "kpi_threshold_config": {
+      "target_value": 92,
+      "red_range": {
+        "min": 9,
+        "max": 18
+      },
+      "yellow_range": {
+        "min": 46,
+        "max": 60
+      },
+      "green_range": {
+        "min": 66,
+        "max": 74
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Total Diagnosis Cases",
+    "description": "Total cases diagnosed",
+    "unit": "Count",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Clinical Doctors",
+    "tags": [
+      "doctor",
+      "diagnosis",
+      "volume"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Count(Diagnosis Cases)",
+    "kpi_threshold_config": {
+      "target_value": 81,
+      "red_range": {
+        "min": 23,
+        "max": 29
+      },
+      "yellow_range": {
+        "min": 36,
+        "max": 38
+      },
+      "green_range": {
+        "min": 83,
+        "max": 91
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Most Common Diagnoses",
+    "description": "Top diagnoses by frequency",
+    "unit": "Count",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Clinical Doctors",
+    "tags": [
+      "doctor",
+      "diagnosis",
+      "common"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "Top N Diagnoses by Count",
+    "kpi_threshold_config": {
+      "target_value": 79,
+      "red_range": {
+        "min": 19,
+        "max": 24
+      },
+      "yellow_range": {
+        "min": 50,
+        "max": 58
+      },
+      "green_range": {
+        "min": 72,
+        "max": 89
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Recurrent Diagnosis Cases",
+    "description": "Repeat diagnoses same patient",
+    "unit": "Count",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Clinical Doctors",
+    "tags": [
+      "doctor",
+      "recurrent",
+      "diagnosis"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "Count(Recurrent Cases)",
+    "kpi_threshold_config": {
+      "target_value": 66,
+      "red_range": {
+        "min": 13,
+        "max": 20
+      },
+      "yellow_range": {
+        "min": 55,
+        "max": 56
+      },
+      "green_range": {
+        "min": 82,
+        "max": 99
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Diagnosis Cases Impact on Revenue",
+    "description": "Revenue impact by diagnosis",
+    "unit": "Currency",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Clinical Doctors",
+    "tags": [
+      "doctor",
+      "diagnosis",
+      "revenue"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "Revenue per Diagnosis Type",
+    "kpi_threshold_config": {
+      "target_value": 32,
+      "red_range": {
+        "min": 14,
+        "max": 20
+      },
+      "yellow_range": {
+        "min": 52,
+        "max": 57
+      },
+      "green_range": {
+        "min": 75,
+        "max": 81
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Consultation Revenue",
+    "description": "Revenue from consultations",
+    "unit": "Currency",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Clinical Doctors",
+    "tags": [
+      "doctor",
+      "consultation",
+      "revenue"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Sum(Consultation Revenue)",
+    "kpi_threshold_config": {
+      "target_value": 32,
+      "red_range": {
+        "min": 12,
+        "max": 22
+      },
+      "yellow_range": {
+        "min": 38,
+        "max": 48
+      },
+      "green_range": {
+        "min": 68,
+        "max": 93
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Employee Turnover Rate",
+    "description": "% staff leaving annually",
+    "unit": "%",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "HR",
+    "tags": [
+      "HR",
+      "turnover",
+      "retention"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "(Departures/Average Staff)×100",
+    "kpi_threshold_config": {
+      "target_value": 3,
+      "red_range": {
+        "min": 25,
+        "max": 27
+      },
+      "yellow_range": {
+        "min": 46,
+        "max": 48
+      },
+      "green_range": {
+        "min": 64,
+        "max": 76
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Staff-to-Patient Ratio",
+    "description": "Staff per patient ratio",
+    "unit": "Ratio",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "HR",
+    "tags": [
+      "HR",
+      "staffing",
+      "ratio"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "Staff Count/Patient Count",
+    "kpi_threshold_config": {
+      "target_value": 26,
+      "red_range": {
+        "min": 3,
+        "max": 22
+      },
+      "yellow_range": {
+        "min": 54,
+        "max": 60
+      },
+      "green_range": {
+        "min": 92,
+        "max": 99
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Employee Satisfaction Score",
+    "description": "Staff satisfaction rating",
+    "unit": "Score",
+    "frequency": "Quarterly",
+    "sector": "healthcare",
+    "category": "HR",
+    "tags": [
+      "HR",
+      "satisfaction",
+      "employee"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "Average(Employee Survey)",
+    "kpi_threshold_config": {
+      "target_value": 54,
+      "red_range": {
+        "min": 19,
+        "max": 29
+      },
+      "yellow_range": {
+        "min": 51,
+        "max": 55
+      },
+      "green_range": {
+        "min": 90,
+        "max": 95
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Absenteeism Rate",
+    "description": "% workdays missed",
+    "unit": "%",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "HR",
+    "tags": [
+      "HR",
+      "absence",
+      "attendance"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "(Absent Days/Total Days)×100",
+    "kpi_threshold_config": {
+      "target_value": 85,
+      "red_range": {
+        "min": 23,
+        "max": 28
+      },
+      "yellow_range": {
+        "min": 45,
+        "max": 58
+      },
+      "green_range": {
+        "min": 60,
+        "max": 79
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Training & Development Completion",
+    "description": "% completing required training",
+    "unit": "%",
+    "frequency": "Quarterly",
+    "sector": "healthcare",
+    "category": "HR",
+    "tags": [
+      "HR",
+      "training",
+      "development"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "(Completed Training/Required)×100",
+    "kpi_threshold_config": {
+      "target_value": 5,
+      "red_range": {
+        "min": 6,
+        "max": 20
+      },
+      "yellow_range": {
+        "min": 35,
+        "max": 47
+      },
+      "green_range": {
+        "min": 81,
+        "max": 94
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Total Leave Days Allocated per Employee",
+    "description": "Annual leave allocation",
+    "unit": "Days",
+    "frequency": "Annually",
+    "sector": "healthcare",
+    "category": "HR",
+    "tags": [
+      "HR",
+      "leave",
+      "allocation"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "Total Leave Days/Employee Count",
+    "kpi_threshold_config": {
+      "target_value": 51,
+      "red_range": {
+        "min": 18,
+        "max": 27
+      },
+      "yellow_range": {
+        "min": 34,
+        "max": 60
+      },
+      "green_range": {
+        "min": 68,
+        "max": 73
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Leave Days Utilized",
+    "description": "% of allocated leave taken",
+    "unit": "%",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "HR",
+    "tags": [
+      "HR",
+      "leave",
+      "utilization"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "(Used Leave/Allocated Leave)×100",
+    "kpi_threshold_config": {
+      "target_value": 87,
+      "red_range": {
+        "min": 22,
+        "max": 29
+      },
+      "yellow_range": {
+        "min": 30,
+        "max": 46
+      },
+      "green_range": {
+        "min": 83,
+        "max": 87
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Leave Balance at any Given Time",
+    "description": "Current leave balance",
+    "unit": "Days",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "HR",
+    "tags": [
+      "HR",
+      "leave",
+      "balance"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "Allocated - Used Leave",
+    "kpi_threshold_config": {
+      "target_value": 4,
+      "red_range": {
+        "min": 4,
+        "max": 29
+      },
+      "yellow_range": {
+        "min": 32,
+        "max": 60
+      },
+      "green_range": {
+        "min": 64,
+        "max": 90
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Percentage of Employees on Leave",
+    "description": "% staff currently on leave",
+    "unit": "%",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "HR",
+    "tags": [
+      "HR",
+      "leave",
+      "percentage"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "(On Leave/Total Staff)×100",
+    "kpi_threshold_config": {
+      "target_value": 64,
+      "red_range": {
+        "min": 15,
+        "max": 26
+      },
+      "yellow_range": {
+        "min": 34,
+        "max": 41
+      },
+      "green_range": {
+        "min": 62,
+        "max": 65
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Clock-in Time",
+    "description": "Average employee arrival time",
+    "unit": "Time",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "HR",
+    "tags": [
+      "HR",
+      "punctuality",
+      "clock-in"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Average(Clock-in Time)",
+    "kpi_threshold_config": {
+      "target_value": 94,
+      "red_range": {
+        "min": 15,
+        "max": 30
+      },
+      "yellow_range": {
+        "min": 43,
+        "max": 52
+      },
+      "green_range": {
+        "min": 94,
+        "max": 95
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Clock-out Time",
+    "description": "Average employee departure time",
+    "unit": "Time",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "HR",
+    "tags": [
+      "HR",
+      "departure",
+      "clock-out"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Average(Clock-out Time)",
+    "kpi_threshold_config": {
+      "target_value": 22,
+      "red_range": {
+        "min": 1,
+        "max": 4
+      },
+      "yellow_range": {
+        "min": 52,
+        "max": 59
+      },
+      "green_range": {
+        "min": 68,
+        "max": 84
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Late Arrivals",
+    "description": "% of late clock-ins",
+    "unit": "%",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "HR",
+    "tags": [
+      "HR",
+      "punctuality",
+      "attendance"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "(Late Arrivals/Total Staff)×100",
+    "kpi_threshold_config": {
+      "target_value": 10,
+      "red_range": {
+        "min": 22,
+        "max": 30
+      },
+      "yellow_range": {
+        "min": 50,
+        "max": 52
+      },
+      "green_range": {
+        "min": 69,
+        "max": 71
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Early Departures",
+    "description": "% leaving before scheduled time",
+    "unit": "%",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "HR",
+    "tags": [
+      "HR",
+      "early departure",
+      "attendance"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "(Early Departures/Total Staff)×100",
+    "kpi_threshold_config": {
+      "target_value": 20,
+      "red_range": {
+        "min": 16,
+        "max": 21
+      },
+      "yellow_range": {
+        "min": 51,
+        "max": 59
+      },
+      "green_range": {
+        "min": 79,
+        "max": 82
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Total Hours Worked per Employee",
+    "description": "Average hours per employee",
+    "unit": "Hours",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "HR",
+    "tags": [
+      "HR",
+      "hours",
+      "productivity"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "Total Hours/Employee Count",
+    "kpi_threshold_config": {
+      "target_value": 48,
+      "red_range": {
+        "min": 21,
+        "max": 29
+      },
+      "yellow_range": {
+        "min": 36,
+        "max": 53
+      },
+      "green_range": {
+        "min": 76,
+        "max": 82
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Overtime Hours",
+    "description": "Hours worked beyond regular",
+    "unit": "Hours",
+    "frequency": "Weekly",
+    "sector": "healthcare",
+    "category": "HR",
+    "tags": [
+      "HR",
+      "overtime",
+      "hours"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "Sum(Overtime Hours)",
+    "kpi_threshold_config": {
+      "target_value": 3,
+      "red_range": {
+        "min": 2,
+        "max": 24
+      },
+      "yellow_range": {
+        "min": 49,
+        "max": 59
+      },
+      "green_range": {
+        "min": 73,
+        "max": 99
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Equipment Downtime",
+    "description": "% time equipment is down",
+    "unit": "%",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "Services - Facility Management",
+    "tags": [
+      "facility",
+      "equipment",
+      "downtime"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "(Downtime Hours/Total Hours)×100",
+    "kpi_threshold_config": {
+      "target_value": 40,
+      "red_range": {
+        "min": 2,
+        "max": 23
+      },
+      "yellow_range": {
+        "min": 52,
+        "max": 59
+      },
+      "green_range": {
+        "min": 92,
+        "max": 100
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Overall Facility Maintenance Efficiency",
+    "description": "Maintenance completion rate",
+    "unit": "%",
+    "frequency": "Weekly",
+    "sector": "healthcare",
+    "category": "Services - Facility Management",
+    "tags": [
+      "facility",
+      "maintenance",
+      "efficiency"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "(Completed Tasks/Total Tasks)×100",
+    "kpi_threshold_config": {
+      "target_value": 50,
+      "red_range": {
+        "min": 5,
+        "max": 30
+      },
+      "yellow_range": {
+        "min": 32,
+        "max": 33
+      },
+      "green_range": {
+        "min": 81,
+        "max": 82
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Laundry Turnaround Time",
+    "description": "Time to process laundry",
+    "unit": "Hours",
+    "frequency": "Daily",
+    "sector": "healthcare",
+    "category": "Services - Laundry",
+    "tags": [
+      "laundry",
+      "turnaround",
+      "service"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Average(Process Time)",
+    "kpi_threshold_config": {
+      "target_value": 50,
+      "red_range": {
+        "min": 3,
+        "max": 19
+      },
+      "yellow_range": {
+        "min": 35,
+        "max": 46
+      },
+      "green_range": {
+        "min": 76,
+        "max": 89
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  },
+  {
+    "name": "Procurement Budget Utilization",
+    "description": "% of budget utilized",
+    "unit": "%",
+    "frequency": "Monthly",
+    "sector": "healthcare",
+    "category": "Procurement - Budget Adherence",
+    "tags": [
+      "procurement",
+      "budget",
+      "utilization"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "(Spent Amount/Budget)×100",
+    "kpi_threshold_config": {
+      "target_value": 16,
+      "red_range": {
+        "min": 15,
+        "max": 26
+      },
+      "yellow_range": {
+        "min": 44,
+        "max": 56
+      },
+      "green_range": {
+        "min": 68,
+        "max": 89
+      },
+      "allow_override": false,
+      "override_audit_note": "string"
+    }
+  }
+]

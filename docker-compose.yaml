@@ -1,0 +1,37 @@
+version: "3.9"
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: command_wall_backend
+    ports:
+      - "8000:8000"
+    env_file:
+      - ./backend/.env
+    depends_on:
+      - mongo
+    networks:
+      - command_wall_network
+    restart: always
+
+  mongo:
+    image: mongo:6
+    container_name: command_wall_mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+    networks:
+      - command_wall_network
+    restart: always
+
+networks:
+  command_wall_network:
+    driver: bridge
+
+volumes:
+  mongo_data:
+
+

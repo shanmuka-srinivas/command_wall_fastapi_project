@@ -1,0 +1,1356 @@
+[
+  {
+    "name": "Revenue Growth Rate",
+    "description": "Measures the percentage increase in a company's revenue over a specific period.",
+    "unit": "%",
+    "frequency": "Quarterly",
+    "sector": "finance",
+    "category": "Financial Performance",
+    "tags": [
+      "revenue",
+      "growth",
+      "finance"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "((Current Period Revenue - Prior Period Revenue) / Prior Period Revenue) * 100",
+    "kpi_threshold_config": {
+      "target_value": 5,
+      "red_range": {
+        "min": -100,
+        "max": 0
+      },
+      "yellow_range": {
+        "min": 0.1,
+        "max": 4.9
+      },
+      "green_range": {
+        "min": 5,
+        "max": 100
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "warning"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Net Profit Margin",
+    "description": "Represents the percentage of revenue that is left after all expenses, including taxes and interest, have been deducted.",
+    "unit": "%",
+    "frequency": "Quarterly",
+    "sector": "finance",
+    "category": "Profitability",
+    "tags": [
+      "profit",
+      "margin",
+      "finance"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "(Net Profit / Total Revenue) * 100",
+    "kpi_threshold_config": {
+      "target_value": 15,
+      "red_range": {
+        "min": 0,
+        "max": 10
+      },
+      "yellow_range": {
+        "min": 10.1,
+        "max": 14.9
+      },
+      "green_range": {
+        "min": 15,
+        "max": 100
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "critical"
+      },
+      "allow_override": true,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Current Ratio",
+    "description": "A liquidity ratio that measures a company's ability to pay short-term obligations.",
+    "unit": "Ratio",
+    "frequency": "Monthly",
+    "sector": "finance",
+    "category": "Liquidity",
+    "tags": [
+      "liquidity",
+      "ratio",
+      "finance"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "Current Assets / Current Liabilities",
+    "kpi_threshold_config": {
+      "target_value": 2,
+      "red_range": {
+        "min": 0,
+        "max": 1
+      },
+      "yellow_range": {
+        "min": 1.1,
+        "max": 1.9
+      },
+      "green_range": {
+        "min": 2,
+        "max": 5
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "info"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Debt-to-Equity Ratio",
+    "description": "Indicates the relative proportion of shareholders' equity and debt used to finance a company's assets.",
+    "unit": "Ratio",
+    "frequency": "Quarterly",
+    "sector": "finance",
+    "category": "Leverage",
+    "tags": [
+      "debt",
+      "equity",
+      "leverage"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "Total Debt / Total Equity",
+    "kpi_threshold_config": {
+      "target_value": 1.5,
+      "red_range": {
+        "min": 2.1,
+        "max": 10
+      },
+      "yellow_range": {
+        "min": 1.6,
+        "max": 2
+      },
+      "green_range": {
+        "min": 0,
+        "max": 1.5
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "warning"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Return on Equity (ROE)",
+    "description": "Measures the profitability of a corporation in relation to stockholders’ equity.",
+    "unit": "%",
+    "frequency": "Annually",
+    "sector": "finance",
+    "category": "Profitability",
+    "tags": [
+      "roe",
+      "profitability",
+      "equity"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "(Net Income / Shareholder's Equity) * 100",
+    "kpi_threshold_config": {
+      "target_value": 15,
+      "red_range": {
+        "min": 0,
+        "max": 10
+      },
+      "yellow_range": {
+        "min": 10.1,
+        "max": 14.9
+      },
+      "green_range": {
+        "min": 15,
+        "max": 100
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "critical"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Return on Assets (ROA)",
+    "description": "An indicator of how profitable a company is relative to its total assets.",
+    "unit": "%",
+    "frequency": "Annually",
+    "sector": "finance",
+    "category": "Profitability",
+    "tags": [
+      "roa",
+      "profitability",
+      "assets"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "(Net Income / Total Assets) * 100",
+    "kpi_threshold_config": {
+      "target_value": 5,
+      "red_range": {
+        "min": 0,
+        "max": 2
+      },
+      "yellow_range": {
+        "min": 2.1,
+        "max": 4.9
+      },
+      "green_range": {
+        "min": 5,
+        "max": 100
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "warning"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Inventory Turnover",
+    "description": "Shows how many times a company has sold and replaced inventory during a given period.",
+    "unit": "Ratio",
+    "frequency": "Quarterly",
+    "sector": "finance",
+    "category": "Efficiency",
+    "tags": [
+      "inventory",
+      "turnover",
+      "efficiency"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "Cost of Goods Sold / Average Inventory",
+    "kpi_threshold_config": {
+      "target_value": 8,
+      "red_range": {
+        "min": 0,
+        "max": 4
+      },
+      "yellow_range": {
+        "min": 4.1,
+        "max": 7.9
+      },
+      "green_range": {
+        "min": 8,
+        "max": 20
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "info"
+      },
+      "allow_override": true,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Accounts Receivable Turnover",
+    "description": "Quantifies a firm's effectiveness in extending credit and collecting debts on that credit.",
+    "unit": "Ratio",
+    "frequency": "Quarterly",
+    "sector": "finance",
+    "category": "Efficiency",
+    "tags": [
+      "accounts receivable",
+      "turnover",
+      "efficiency"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "Net Credit Sales / Average Accounts Receivable",
+    "kpi_threshold_config": {
+      "target_value": 10,
+      "red_range": {
+        "min": 0,
+        "max": 5
+      },
+      "yellow_range": {
+        "min": 5.1,
+        "max": 9.9
+      },
+      "green_range": {
+        "min": 10,
+        "max": 30
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "info"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Accounts Payable Turnover",
+    "description": "A short-term liquidity measure used to quantify the rate at which a company pays off its suppliers.",
+    "unit": "Ratio",
+    "frequency": "Quarterly",
+    "sector": "finance",
+    "category": "Efficiency",
+    "tags": [
+      "accounts payable",
+      "turnover",
+      "efficiency"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "Total Supplier Purchases / Average Accounts Payable",
+    "kpi_threshold_config": {
+      "target_value": 6,
+      "red_range": {
+        "min": 0,
+        "max": 3
+      },
+      "yellow_range": {
+        "min": 3.1,
+        "max": 5.9
+      },
+      "green_range": {
+        "min": 6,
+        "max": 12
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "info"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Cash Conversion Cycle (CCC)",
+    "description": "The length of time, in days, that it takes for a company to convert its investments in inventory and other resources into cash flows from sales.",
+    "unit": "Days",
+    "frequency": "Quarterly",
+    "sector": "finance",
+    "category": "Efficiency",
+    "tags": [
+      "cash cycle",
+      "efficiency"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "Days of Inventory Outstanding + Days Sales Outstanding - Days Payable Outstanding",
+    "kpi_threshold_config": {
+      "target_value": 30,
+      "red_range": {
+        "min": 46,
+        "max": 100
+      },
+      "yellow_range": {
+        "min": 31,
+        "max": 45
+      },
+      "green_range": {
+        "min": 0,
+        "max": 30
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "warning"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Operating Cash Flow (OCF)",
+    "description": "The amount of cash generated by a company's normal business operations.",
+    "unit": "Currency",
+    "frequency": "Quarterly",
+    "sector": "finance",
+    "category": "Cash Flow",
+    "tags": [
+      "cash flow",
+      "operations"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "Net Income + Non-Cash Expenses - Change in Working Capital",
+    "kpi_threshold_config": {
+      "target_value": 1000000,
+      "red_range": {
+        "min": 0,
+        "max": 500000
+      },
+      "yellow_range": {
+        "min": 500001,
+        "max": 999999
+      },
+      "green_range": {
+        "min": 1000000,
+        "max": 10000000
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "critical"
+      },
+      "allow_override": true,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Free Cash Flow (FCF)",
+    "description": "The cash a company produces through its operations, after subtracting the cash expenditures in capital assets.",
+    "unit": "Currency",
+    "frequency": "Quarterly",
+    "sector": "finance",
+    "category": "Cash Flow",
+    "tags": [
+      "cash flow",
+      "fcf"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "Operating Cash Flow - Capital Expenditures",
+    "kpi_threshold_config": {
+      "target_value": 500000,
+      "red_range": {
+        "min": 0,
+        "max": 200000
+      },
+      "yellow_range": {
+        "min": 200001,
+        "max": 499999
+      },
+      "green_range": {
+        "min": 500000,
+        "max": 5000000
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "warning"
+      },
+      "allow_override": true,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Earnings Per Share (EPS)",
+    "description": "The portion of a company's profit allocated to each outstanding share of common stock.",
+    "unit": "Currency",
+    "frequency": "Quarterly",
+    "sector": "finance",
+    "category": "Valuation",
+    "tags": [
+      "eps",
+      "valuation",
+      "earnings"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "(Net Income - Preferred Dividends) / Average Outstanding Shares",
+    "kpi_threshold_config": {
+      "target_value": 2.5,
+      "red_range": {
+        "min": 0,
+        "max": 1
+      },
+      "yellow_range": {
+        "min": 1.1,
+        "max": 2.4
+      },
+      "green_range": {
+        "min": 2.5,
+        "max": 10
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "info"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Price-to-Earnings (P/E) Ratio",
+    "description": "The ratio for valuing a company that measures its current share price relative to its per-share earnings.",
+    "unit": "Ratio",
+    "frequency": "Daily",
+    "sector": "finance",
+    "category": "Valuation",
+    "tags": [
+      "p/e",
+      "valuation"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "Market Value per Share / Earnings per Share",
+    "kpi_threshold_config": {
+      "target_value": 15,
+      "red_range": {
+        "min": 25.1,
+        "max": 100
+      },
+      "yellow_range": {
+        "min": 20.1,
+        "max": 25
+      },
+      "green_range": {
+        "min": 0,
+        "max": 20
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "info"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Dividend Yield",
+    "description": "A financial ratio that shows how much a company pays out in dividends each year relative to its stock price.",
+    "unit": "%",
+    "frequency": "Quarterly",
+    "sector": "finance",
+    "category": "Valuation",
+    "tags": [
+      "dividend",
+      "yield",
+      "valuation"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "(Annual Dividends per Share / Price per Share) * 100",
+    "kpi_threshold_config": {
+      "target_value": 3,
+      "red_range": {
+        "min": 0,
+        "max": 1
+      },
+      "yellow_range": {
+        "min": 1.1,
+        "max": 2.9
+      },
+      "green_range": {
+        "min": 3,
+        "max": 10
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "info"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Book Value Per Share (BVPS)",
+    "description": "The ratio of equity available to common shareholders divided by the number of outstanding shares.",
+    "unit": "Currency",
+    "frequency": "Quarterly",
+    "sector": "finance",
+    "category": "Valuation",
+    "tags": [
+      "bvps",
+      "valuation",
+      "book value"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "(Total Equity - Preferred Equity) / Total Shares Outstanding",
+    "kpi_threshold_config": {
+      "target_value": 25,
+      "red_range": {
+        "min": 0,
+        "max": 15
+      },
+      "yellow_range": {
+        "min": 15.1,
+        "max": 24.9
+      },
+      "green_range": {
+        "min": 25,
+        "max": 100
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "info"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Enterprise Value (EV)",
+    "description": "A measure of a company's total value, often used as a more comprehensive alternative to equity market capitalization.",
+    "unit": "Currency",
+    "frequency": "Daily",
+    "sector": "finance",
+    "category": "Valuation",
+    "tags": [
+      "ev",
+      "valuation"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "Market Capitalization + Total Debt - Cash and Cash Equivalents",
+    "kpi_threshold_config": {
+      "target_value": 50000000,
+      "red_range": {
+        "min": 0,
+        "max": 25000000
+      },
+      "yellow_range": {
+        "min": 25000001,
+        "max": 49999999
+      },
+      "green_range": {
+        "min": 50000000,
+        "max": 1000000000
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "info"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Gross Profit Margin",
+    "description": "Represents the proportion of money left over from revenues after accounting for the cost of goods sold (COGS).",
+    "unit": "%",
+    "frequency": "Quarterly",
+    "sector": "finance",
+    "category": "Profitability",
+    "tags": [
+      "profit",
+      "margin",
+      "gross"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "((Revenue - COGS) / Revenue) * 100",
+    "kpi_threshold_config": {
+      "target_value": 40,
+      "red_range": {
+        "min": 0,
+        "max": 30
+      },
+      "yellow_range": {
+        "min": 30.1,
+        "max": 39.9
+      },
+      "green_range": {
+        "min": 40,
+        "max": 100
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "warning"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Operating Margin",
+    "description": "Measures how much profit a company makes on a dollar of sales, after paying for variable costs of production, but before paying interest or tax.",
+    "unit": "%",
+    "frequency": "Quarterly",
+    "sector": "finance",
+    "category": "Profitability",
+    "tags": [
+      "profit",
+      "margin",
+      "operating"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "(Operating Income / Revenue) * 100",
+    "kpi_threshold_config": {
+      "target_value": 20,
+      "red_range": {
+        "min": 0,
+        "max": 10
+      },
+      "yellow_range": {
+        "min": 10.1,
+        "max": 19.9
+      },
+      "green_range": {
+        "min": 20,
+        "max": 100
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "critical"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Customer Acquisition Cost (CAC)",
+    "description": "The cost associated with convincing a customer to buy a product or service.",
+    "unit": "Currency",
+    "frequency": "Monthly",
+    "sector": "finance",
+    "category": "Customer Metrics",
+    "tags": [
+      "cac",
+      "customer"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "Total Marketing and Sales Spend / Number of New Customers Acquired",
+    "kpi_threshold_config": {
+      "target_value": 100,
+      "red_range": {
+        "min": 151,
+        "max": 500
+      },
+      "yellow_range": {
+        "min": 101,
+        "max": 150
+      },
+      "green_range": {
+        "min": 0,
+        "max": 100
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "warning"
+      },
+      "allow_override": true,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Customer Lifetime Value (CLV)",
+    "description": "A prediction of the net profit attributed to the entire future relationship with a customer.",
+    "unit": "Currency",
+    "frequency": "Monthly",
+    "sector": "finance",
+    "category": "Customer Metrics",
+    "tags": [
+      "clv",
+      "customer"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "(Average Purchase Value * Average Purchase Frequency Rate) * Average Customer Lifespan",
+    "kpi_threshold_config": {
+      "target_value": 500,
+      "red_range": {
+        "min": 0,
+        "max": 300
+      },
+      "yellow_range": {
+        "min": 301,
+        "max": 499
+      },
+      "green_range": {
+        "min": 500,
+        "max": 5000
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "info"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "CLV to CAC Ratio",
+    "description": "Compares the value of a customer over their lifetime to the cost of acquiring them.",
+    "unit": "Ratio",
+    "frequency": "Monthly",
+    "sector": "finance",
+    "category": "Customer Metrics",
+    "tags": [
+      "clv",
+      "cac",
+      "customer"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "Customer Lifetime Value / Customer Acquisition Cost",
+    "kpi_threshold_config": {
+      "target_value": 3,
+      "red_range": {
+        "min": 0,
+        "max": 1
+      },
+      "yellow_range": {
+        "min": 1.1,
+        "max": 2.9
+      },
+      "green_range": {
+        "min": 3,
+        "max": 10
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "critical"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Churn Rate",
+    "description": "The rate at which customers stop doing business with a company over a given period of time.",
+    "unit": "%",
+    "frequency": "Monthly",
+    "sector": "finance",
+    "category": "Customer Metrics",
+    "tags": [
+      "churn",
+      "customer"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "((Customers at Beginning of Period - Customers at End of Period) / Customers at Beginning of Period) * 100",
+    "kpi_threshold_config": {
+      "target_value": 5,
+      "red_range": {
+        "min": 10.1,
+        "max": 100
+      },
+      "yellow_range": {
+        "min": 5.1,
+        "max": 10
+      },
+      "green_range": {
+        "min": 0,
+        "max": 5
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "critical"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Working Capital Ratio",
+    "description": "Measures a company's ability to pay its current liabilities with its current assets.",
+    "unit": "Ratio",
+    "frequency": "Monthly",
+    "sector": "finance",
+    "category": "Liquidity",
+    "tags": [
+      "liquidity",
+      "working capital"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "Current Assets / Current Liabilities",
+    "kpi_threshold_config": {
+      "target_value": 2,
+      "red_range": {
+        "min": 0,
+        "max": 1
+      },
+      "yellow_range": {
+        "min": 1.1,
+        "max": 1.9
+      },
+      "green_range": {
+        "min": 2,
+        "max": 5
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "warning"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Quick Ratio (Acid-Test Ratio)",
+    "description": "Measures the ability of a company to pay all of its current liabilities if they were to come due immediately.",
+    "unit": "Ratio",
+    "frequency": "Monthly",
+    "sector": "finance",
+    "category": "Liquidity",
+    "tags": [
+      "liquidity",
+      "quick ratio"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "(Current Assets - Inventory) / Current Liabilities",
+    "kpi_threshold_config": {
+      "target_value": 1,
+      "red_range": {
+        "min": 0,
+        "max": 0.5
+      },
+      "yellow_range": {
+        "min": 0.6,
+        "max": 0.9
+      },
+      "green_range": {
+        "min": 1,
+        "max": 3
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "critical"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "EBITDA Margin",
+    "description": "A measure of a company's operating profit as a percentage of its revenue.",
+    "unit": "%",
+    "frequency": "Quarterly",
+    "sector": "finance",
+    "category": "Profitability",
+    "tags": [
+      "ebitda",
+      "margin",
+      "profitability"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "(EBITDA / Total Revenue) * 100",
+    "kpi_threshold_config": {
+      "target_value": 25,
+      "red_range": {
+        "min": 0,
+        "max": 15
+      },
+      "yellow_range": {
+        "min": 15.1,
+        "max": 24.9
+      },
+      "green_range": {
+        "min": 25,
+        "max": 100
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "warning"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Employee Turnover Rate",
+    "description": "The percentage of employees who leave an organization during a certain period of time.",
+    "unit": "%",
+    "frequency": "Annually",
+    "sector": "finance",
+    "category": "Employee Metrics",
+    "tags": [
+      "employee",
+      "turnover",
+      "hr"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "(Number of Employees Who Left / Average Number of Employees) * 100",
+    "kpi_threshold_config": {
+      "target_value": 10,
+      "red_range": {
+        "min": 15.1,
+        "max": 100
+      },
+      "yellow_range": {
+        "min": 10.1,
+        "max": 15
+      },
+      "green_range": {
+        "min": 0,
+        "max": 10
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "warning"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Revenue Per Employee",
+    "description": "A measure of how much revenue is generated per employee.",
+    "unit": "Currency",
+    "frequency": "Annually",
+    "sector": "finance",
+    "category": "Employee Metrics",
+    "tags": [
+      "revenue",
+      "employee",
+      "hr"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Total Revenue / Number of Employees",
+    "kpi_threshold_config": {
+      "target_value": 250000,
+      "red_range": {
+        "min": 0,
+        "max": 150000
+      },
+      "yellow_range": {
+        "min": 150001,
+        "max": 249999
+      },
+      "green_range": {
+        "min": 250000,
+        "max": 1000000
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "info"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Average Deal Size",
+    "description": "The average revenue generated from each closed deal.",
+    "unit": "Currency",
+    "frequency": "Monthly",
+    "sector": "finance",
+    "category": "Sales",
+    "tags": [
+      "sales",
+      "deal size"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Total Revenue from New Customers / Number of New Customers",
+    "kpi_threshold_config": {
+      "target_value": 5000,
+      "red_range": {
+        "min": 0,
+        "max": 3000
+      },
+      "yellow_range": {
+        "min": 3001,
+        "max": 4999
+      },
+      "green_range": {
+        "min": 5000,
+        "max": 20000
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "info"
+      },
+      "allow_override": true,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Sales Cycle Length",
+    "description": "The average time it takes to close a deal, from initial contact to the final sale.",
+    "unit": "Days",
+    "frequency": "Quarterly",
+    "sector": "finance",
+    "category": "Sales",
+    "tags": [
+      "sales",
+      "sales cycle"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Total Number of Days to Close All Deals / Number of Deals Closed",
+    "kpi_threshold_config": {
+      "target_value": 60,
+      "red_range": {
+        "min": 91,
+        "max": 365
+      },
+      "yellow_range": {
+        "min": 61,
+        "max": 90
+      },
+      "green_range": {
+        "min": 0,
+        "max": 60
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "warning"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Lead Conversion Rate",
+    "description": "The percentage of leads that are converted into customers.",
+    "unit": "%",
+    "frequency": "Monthly",
+    "sector": "finance",
+    "category": "Sales",
+    "tags": [
+      "sales",
+      "leads",
+      "conversion"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "(Number of New Customers / Number of Leads) * 100",
+    "kpi_threshold_config": {
+      "target_value": 10,
+      "red_range": {
+        "min": 0,
+        "max": 5
+      },
+      "yellow_range": {
+        "min": 5.1,
+        "max": 9.9
+      },
+      "green_range": {
+        "min": 10,
+        "max": 100
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "info"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Website Traffic",
+    "description": "The total number of visitors to the company's website.",
+    "unit": "Number",
+    "frequency": "Daily",
+    "sector": "finance",
+    "category": "Marketing",
+    "tags": [
+      "marketing",
+      "website",
+      "traffic"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Sum of all unique visitors to the website",
+    "kpi_threshold_config": {
+      "target_value": 10000,
+      "red_range": {
+        "min": 0,
+        "max": 5000
+      },
+      "yellow_range": {
+        "min": 5001,
+        "max": 9999
+      },
+      "green_range": {
+        "min": 10000,
+        "max": 100000
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "info"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Social Media Engagement Rate",
+    "description": "Measures the level of interaction that content receives from an audience on social media.",
+    "unit": "%",
+    "frequency": "Weekly",
+    "sector": "finance",
+    "category": "Marketing",
+    "tags": [
+      "marketing",
+      "social media",
+      "engagement"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "((Total Likes + Comments + Shares) / Total Followers) * 100",
+    "kpi_threshold_config": {
+      "target_value": 2,
+      "red_range": {
+        "min": 0,
+        "max": 0.5
+      },
+      "yellow_range": {
+        "min": 0.6,
+        "max": 1.9
+      },
+      "green_range": {
+        "min": 2,
+        "max": 10
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "info"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Email Open Rate",
+    "description": "The percentage of the total number of recipients who opened an email campaign.",
+    "unit": "%",
+    "frequency": "Weekly",
+    "sector": "finance",
+    "category": "Marketing",
+    "tags": [
+      "marketing",
+      "email"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "(Number of Unique Opens / Number of Emails Delivered) * 100",
+    "kpi_threshold_config": {
+      "target_value": 20,
+      "red_range": {
+        "min": 0,
+        "max": 10
+      },
+      "yellow_range": {
+        "min": 10.1,
+        "max": 19.9
+      },
+      "green_range": {
+        "min": 20,
+        "max": 100
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "info"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Cost Per Lead (CPL)",
+    "description": "Measures the cost-effectiveness of marketing campaigns in generating new leads.",
+    "unit": "Currency",
+    "frequency": "Monthly",
+    "sector": "finance",
+    "category": "Marketing",
+    "tags": [
+      "marketing",
+      "cpl",
+      "leads"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Total Cost of Campaign / Total Number of Leads Generated",
+    "kpi_threshold_config": {
+      "target_value": 50,
+      "red_range": {
+        "min": 76,
+        "max": 200
+      },
+      "yellow_range": {
+        "min": 51,
+        "max": 75
+      },
+      "green_range": {
+        "min": 0,
+        "max": 50
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "warning"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Marketing ROI",
+    "description": "Measures the amount of revenue a marketing campaign generates compared to the cost of that campaign.",
+    "unit": "%",
+    "frequency": "Quarterly",
+    "sector": "finance",
+    "category": "Marketing",
+    "tags": [
+      "marketing",
+      "roi"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "((Sales Growth - Marketing Cost) / Marketing Cost) * 100",
+    "kpi_threshold_config": {
+      "target_value": 500,
+      "red_range": {
+        "min": 0,
+        "max": 200
+      },
+      "yellow_range": {
+        "min": 201,
+        "max": 499
+      },
+      "green_range": {
+        "min": 500,
+        "max": 2000
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "critical"
+      },
+      "allow_override": true,
+      "override_audit_note": ""
+    }
+  }
+]

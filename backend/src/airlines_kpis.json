@@ -1,0 +1,533 @@
+[
+  {
+    "name": "On-Time Performance (OTP)",
+    "description": "Percentage of flights that departed or arrived within 15 minutes of the scheduled time.",
+    "unit": "%",
+    "frequency": "Daily",
+    "sector": "airlines",
+    "category": "Operational Efficiency",
+    "tags": [
+      "otp",
+      "punctuality",
+      "operations"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "(Number of On-Time Flights / Total Number of Flights) * 100",
+    "kpi_threshold_config": {
+      "target_value": 85,
+      "red_range": {
+        "min": 0,
+        "max": 75
+      },
+      "yellow_range": {
+        "min": 75.1,
+        "max": 84.9
+      },
+      "green_range": {
+        "min": 85,
+        "max": 100
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "info"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Passenger Load Factor (PLF)",
+    "description": "The percentage of available seating capacity that has been filled with passengers.",
+    "unit": "%",
+    "frequency": "Monthly",
+    "sector": "airlines",
+    "category": "Revenue Management",
+    "tags": [
+      "plf",
+      "capacity",
+      "revenue"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "(Revenue Passenger Kilometers / Available Seat Kilometers) * 100",
+    "kpi_threshold_config": {
+      "target_value": 80,
+      "red_range": {
+        "min": 0,
+        "max": 70
+      },
+      "yellow_range": {
+        "min": 70.1,
+        "max": 79.9
+      },
+      "green_range": {
+        "min": 80,
+        "max": 100
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "info"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Revenue Per Available Seat Kilometer (RASK)",
+    "description": "Measures the revenue generated per available seat kilometer, indicating efficiency in filling seats and generating revenue.",
+    "unit": "USD",
+    "frequency": "Quarterly",
+    "sector": "airlines",
+    "category": "Financial Performance",
+    "tags": [
+      "rask",
+      "revenue",
+      "finance"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "Total Revenue / Available Seat Kilometers (ASK)",
+    "kpi_threshold_config": {
+      "target_value": 0.12,
+      "red_range": {
+        "min": 0,
+        "max": 0.09
+      },
+      "yellow_range": {
+        "min": 0.091,
+        "max": 0.119
+      },
+      "green_range": {
+        "min": 0.12,
+        "max": 1
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "info"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Cost Per Available Seat Kilometer (CASK)",
+    "description": "Measures the airline's operating costs per available seat kilometer.",
+    "unit": "USD",
+    "frequency": "Quarterly",
+    "sector": "airlines",
+    "category": "Financial Performance",
+    "tags": [
+      "cask",
+      "cost",
+      "finance"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "Total Operating Costs / Available Seat Kilometers (ASK)",
+    "kpi_threshold_config": {
+      "target_value": 0.1,
+      "red_range": {
+        "min": 0.12,
+        "max": 1
+      },
+      "yellow_range": {
+        "min": 0.101,
+        "max": 0.119
+      },
+      "green_range": {
+        "min": 0,
+        "max": 0.1
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "info"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Customer Satisfaction Score (CSAT)",
+    "description": "Measures passenger satisfaction with their travel experience, typically through post-flight surveys.",
+    "unit": "Score (1-5)",
+    "frequency": "Monthly",
+    "sector": "airlines",
+    "category": "Customer Experience",
+    "tags": [
+      "csat",
+      "satisfaction",
+      "cx"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "Average score from customer satisfaction surveys",
+    "kpi_threshold_config": {
+      "target_value": 4.5,
+      "red_range": {
+        "min": 1,
+        "max": 3.8
+      },
+      "yellow_range": {
+        "min": 3.9,
+        "max": 4.4
+      },
+      "green_range": {
+        "min": 4.5,
+        "max": 5
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "info"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Mishandled Baggage Rate",
+    "description": "The number of mishandled baggage reports per 1,000 passengers.",
+    "unit": "Bags per 1000 pax",
+    "frequency": "Monthly",
+    "sector": "airlines",
+    "category": "Operational Efficiency",
+    "tags": [
+      "baggage",
+      "operations",
+      "cx"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "(Total Mishandled Bags / Total Passengers) * 1000",
+    "kpi_threshold_config": {
+      "target_value": 2.5,
+      "red_range": {
+        "min": 4,
+        "max": 100
+      },
+      "yellow_range": {
+        "min": 2.6,
+        "max": 3.9
+      },
+      "green_range": {
+        "min": 0,
+        "max": 2.5
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "info"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Aircraft Utilization Rate",
+    "description": "The average number of hours an aircraft is in use per day.",
+    "unit": "Hours per day",
+    "frequency": "Daily",
+    "sector": "airlines",
+    "category": "Asset Management",
+    "tags": [
+      "utilization",
+      "assets",
+      "operations"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "Total Block Hours / (Number of Aircraft * Number of Days)",
+    "kpi_threshold_config": {
+      "target_value": 12,
+      "red_range": {
+        "min": 0,
+        "max": 9
+      },
+      "yellow_range": {
+        "min": 9.1,
+        "max": 11.9
+      },
+      "green_range": {
+        "min": 12,
+        "max": 24
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "info"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Ancillary Revenue Per Passenger",
+    "description": "The average revenue generated from non-ticket sources (e.g., baggage fees, seat selection, in-flight sales) per passenger.",
+    "unit": "USD",
+    "frequency": "Monthly",
+    "sector": "airlines",
+    "category": "Revenue Management",
+    "tags": [
+      "ancillary",
+      "revenue"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "Total Ancillary Revenue / Total Number of Passengers",
+    "kpi_threshold_config": {
+      "target_value": 25,
+      "red_range": {
+        "min": 0,
+        "max": 18
+      },
+      "yellow_range": {
+        "min": 18.1,
+        "max": 24.9
+      },
+      "green_range": {
+        "min": 25,
+        "max": 200
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "info"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Net Promoter Score (NPS)",
+    "description": "Measures customer loyalty by asking how likely they are to recommend the airline to others.",
+    "unit": "Score (-100 to 100)",
+    "frequency": "Quarterly",
+    "sector": "airlines",
+    "category": "Customer Experience",
+    "tags": [
+      "nps",
+      "loyalty",
+      "cx"
+    ],
+    "client_pack_id": 1,
+    "calculation_logic": "% Promoters - % Detractors",
+    "kpi_threshold_config": {
+      "target_value": 40,
+      "red_range": {
+        "min": -100,
+        "max": 20
+      },
+      "yellow_range": {
+        "min": 21,
+        "max": 39
+      },
+      "green_range": {
+        "min": 40,
+        "max": 100
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "info"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Flight Cancellation Rate",
+    "description": "The percentage of scheduled flights that were cancelled.",
+    "unit": "%",
+    "frequency": "Monthly",
+    "sector": "airlines",
+    "category": "Operational Reliability",
+    "tags": [
+      "cancellations",
+      "reliability",
+      "operations"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "(Number of Cancelled Flights / Total Scheduled Flights) * 100",
+    "kpi_threshold_config": {
+      "target_value": 1,
+      "red_range": {
+        "min": 2.5,
+        "max": 100
+      },
+      "yellow_range": {
+        "min": 1.1,
+        "max": 2.4
+      },
+      "green_range": {
+        "min": 0,
+        "max": 1
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "info"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Average Turnaround Time",
+    "description": "The average time it takes to unload an arriving aircraft and prepare it for its next departure.",
+    "unit": "Minutes",
+    "frequency": "Daily",
+    "sector": "airlines",
+    "category": "Ground Operations",
+    "tags": [
+      "turnaround",
+      "ground ops",
+      "efficiency"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Average(Time of Departure - Time of Arrival) for aircraft at the gate",
+    "kpi_threshold_config": {
+      "target_value": 45,
+      "red_range": {
+        "min": 60,
+        "max": 200
+      },
+      "yellow_range": {
+        "min": 46,
+        "max": 59
+      },
+      "green_range": {
+        "min": 0,
+        "max": 45
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "info"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Website/App Conversion Rate",
+    "description": "Percentage of website or mobile app visitors who complete a booking.",
+    "unit": "%",
+    "frequency": "Weekly",
+    "sector": "airlines",
+    "category": "Digital Sales",
+    "tags": [
+      "conversion",
+      "sales",
+      "digital"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "(Number of Bookings / Number of Unique Visitors) * 100",
+    "kpi_threshold_config": {
+      "target_value": 3,
+      "red_range": {
+        "min": 0,
+        "max": 1.5
+      },
+      "yellow_range": {
+        "min": 1.6,
+        "max": 2.9
+      },
+      "green_range": {
+        "min": 3,
+        "max": 100
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "info"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Fuel Efficiency",
+    "description": "The amount of fuel consumed per available seat kilometer.",
+    "unit": "Liters/ASK",
+    "frequency": "Monthly",
+    "sector": "airlines",
+    "category": "Cost Management",
+    "tags": [
+      "fuel",
+      "efficiency",
+      "cost"
+    ],
+    "client_pack_id": 2,
+    "calculation_logic": "Total Fuel Consumed (Liters) / Total Available Seat Kilometers (ASK)",
+    "kpi_threshold_config": {
+      "target_value": 0.03,
+      "red_range": {
+        "min": 0.04,
+        "max": 1
+      },
+      "yellow_range": {
+        "min": 0.031,
+        "max": 0.039
+      },
+      "green_range": {
+        "min": 0,
+        "max": 0.03
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "info"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  },
+  {
+    "name": "Employee Turnover Rate",
+    "description": "The percentage of employees who leave the company within a given period.",
+    "unit": "%",
+    "frequency": "Annual",
+    "sector": "airlines",
+    "category": "Human Resources",
+    "tags": [
+      "turnover",
+      "hr",
+      "employees"
+    ],
+    "client_pack_id": 3,
+    "calculation_logic": "(Number of Employees Who Left / Average Number of Employees) * 100",
+    "kpi_threshold_config": {
+      "target_value": 10,
+      "red_range": {
+        "min": 15,
+        "max": 100
+      },
+      "yellow_range": {
+        "min": 10.1,
+        "max": 14.9
+      },
+      "green_range": {
+        "min": 0,
+        "max": 10
+      },
+      "alert_rule": {
+        "deviation_percent": 0,
+        "upper_bound": 0,
+        "lower_bound": 0,
+        "alert_severity": "info"
+      },
+      "allow_override": false,
+      "override_audit_note": ""
+    }
+  }
+]
